@@ -7,6 +7,14 @@ class I18n {
     }
 
     detectLanguage() {
+        try {
+            const params = new URLSearchParams(window.location.search || '');
+            const urlLang = params.get('lang');
+            if (urlLang && this.supportedLanguages.includes(urlLang)) {
+                return urlLang;
+            }
+        } catch (error) {}
+
         // localStorage에서 저장된 언어 확인
         const saved = localStorage.getItem('selectedLanguage');
         if (saved && this.supportedLanguages.includes(saved)) {
