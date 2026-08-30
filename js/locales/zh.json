@@ -25,8 +25,6 @@
   },
   "result": {
     "title": "测试完成!",
-    "percentile": "前N%",
-    "top": "前",
     "wpm": "每分钟字数",
     "accuracy": "准确度",
     "combo": "最大连击",
@@ -39,7 +37,7 @@
     "title": "也试试这些"
   },
   "share": {
-    "text": "打字速度: {wpm} WPM / 准确度: {accuracy}% (等级: {grade}) - 尝试一下!",
+    "text": "打字速度: {wpm} WPM / 准确度: {accuracy}% - 尝试一下!",
     "title": "打字速度测试"
   },
   "difficulty.title": "选择难度",

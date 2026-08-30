@@ -25,8 +25,6 @@
   },
   "result": {
     "title": "テスト完了!",
-    "percentile": "上位N%",
-    "top": "上位",
     "wpm": "WPM",
     "accuracy": "精度",
     "combo": "最大コンボ",
@@ -39,7 +37,7 @@
     "title": "これも試して"
   },
   "share": {
-    "text": "タイピング速度: {wpm} WPM / 精度: {accuracy}% (評価: {grade}) - 試してみてください!",
+    "text": "タイピング速度: {wpm} WPM / 精度: {accuracy}% - 試してみてください!",
     "title": "タイピング速度テスト"
   },
   "difficulty.title": "難易度を選択",

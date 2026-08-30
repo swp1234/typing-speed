@@ -25,8 +25,6 @@
   },
   "result": {
     "title": "Test tamamlandı!",
-    "percentile": "İlk N%",
-    "top": "En iyi",
     "wpm": "WPM",
     "accuracy": "Doğruluk",
     "combo": "En iyi kombo",
@@ -39,7 +37,7 @@
     "title": "Bunları da deneyin"
   },
   "share": {
-    "text": "Yazma Hızı: {wpm} WPM / Doğruluk: {accuracy}% (Not: {grade}) - Dene!",
+    "text": "Yazma Hızı: {wpm} WPM / Doğruluk: {accuracy}% - Dene!",
     "title": "Yazma Hızı Testi"
   },
   "difficulty.title": "Zorluk Seçin",

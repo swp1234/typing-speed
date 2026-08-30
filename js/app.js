@@ -1,3 +1,20 @@
+const TYPING_ENTRY_SOURCES = new Set([
+    'es_typing_speed_primary',
+    'es_typing_speed_easy',
+    'es_typing_speed_normal',
+    'es_typing_speed_hard'
+]);
+
+function typingTrack(name, params = {}) {
+    if (typeof window.gtag !== 'function') return;
+    window.gtag('event', name, {
+        app_slug: 'typing-speed',
+        page_language: window.i18n?.currentLang || document.documentElement.lang || 'en',
+        transport_type: 'beacon',
+        ...params
+    });
+}
+
 class TypingSpeedTest {
     constructor() {
         this.gameState = 'start'; // start, word-mode, sentence-mode, result
@@ -20,10 +37,39 @@ class TypingSpeedTest {
         this.maxCombo = 0;
         this.lastWordCount = 0;
         this.wpmMilestonesReached = new Set();
+        this.startEventSent = false;
+        this.completeEventSent = false;
+        this.entry = this.readEntry();
 
         this.initElements();
         this.loadStats();
         this.attachEventListeners();
+        this.applyLinkedEntry();
+        typingTrack('typing_test_view', { entry_surface: this.entry.source, entry_mode: this.entry.mode });
+    }
+
+    readEntry() {
+        const params = new URLSearchParams(window.location.search || '');
+        const requestedSource = params.get('source') || '';
+        const requestedMode = params.get('mode');
+        const requestedDifficulty = params.get('difficulty');
+        return {
+            source: TYPING_ENTRY_SOURCES.has(requestedSource) ? requestedSource : 'direct',
+            mode: ['word', 'sentence'].includes(requestedMode) ? requestedMode : 'manual',
+            difficulty: ['easy', 'normal', 'hard'].includes(requestedDifficulty) ? requestedDifficulty : 'normal'
+        };
+    }
+
+    applyLinkedEntry() {
+        if (this.entry.mode === 'manual') return;
+        const modeButton = document.querySelector(`.mode-card[data-mode="${this.entry.mode}"]`);
+        modeButton?.classList.add('linked-entry');
+        if (this.entry.mode === 'word') {
+            this.pendingMode = 'word';
+            this.difficulty = this.entry.difficulty;
+            document.getElementById('difficulty-select')?.classList.remove('hidden');
+            document.querySelector(`.difficulty-card[data-difficulty="${this.entry.difficulty}"]`)?.classList.add('linked-entry');
+        }
     }
 
     initElements() {
@@ -42,8 +88,6 @@ class TypingSpeedTest {
         // 결과 관련 요소
         this.resultEmoji = document.getElementById('result-emoji');
         this.resultTitle = document.getElementById('result-title');
-        this.resultGrade = document.getElementById('result-grade');
-        this.resultPercentile = document.getElementById('result-percentile');
         this.resultWpm = document.getElementById('result-wpm');
         this.resultAccuracy = document.getElementById('result-accuracy');
         this.shareButton = document.getElementById('share-button');
@@ -148,6 +192,7 @@ class TypingSpeedTest {
         this.maxCombo = 0;
         this.lastWordCount = 0;
         this.wpmMilestonesReached = new Set();
+        this.completeEventSent = false;
 
         // Difficulty-based settings for word mode
         const diffConfig = { easy: { time: 90, words: 20 }, normal: { time: 60, words: 30 }, hard: { time: 30, words: 40 } };
@@ -157,9 +202,18 @@ class TypingSpeedTest {
 
         // 테스트 텍스트 생성
         if (mode === 'word') {
-            this.testText = wordData.getRandomWords(config.words);
+            this.testText = wordData.getRandomWords(config.words, i18n.currentLang);
         } else {
-            this.testText = wordData.getRandomSentences(3, i18n.currentLang === 'ko');
+            this.testText = wordData.getRandomSentences(3, i18n.currentLang);
+        }
+
+        if (!this.startEventSent) {
+            this.startEventSent = true;
+            typingTrack('typing_test_start', {
+                entry_surface: this.entry.source,
+                test_mode: mode,
+                test_difficulty: mode === 'word' ? this.difficulty : 'sentence'
+            });
         }
 
         // Hide difficulty select
@@ -354,6 +408,8 @@ class TypingSpeedTest {
     }
 
     endGame() {
+        if (this.completeEventSent) return;
+        this.completeEventSent = true;
         this.testStarted = false;
         if (this.timerInterval) clearInterval(this.timerInterval);
 
@@ -361,6 +417,11 @@ class TypingSpeedTest {
 
         // 결과 계산
         this.calculateResults();
+        typingTrack('typing_test_complete', {
+            entry_surface: this.entry.source,
+            test_mode: this.mode,
+            test_difficulty: this.mode === 'word' ? this.difficulty : 'sentence'
+        });
 
         const showResult = () => {
             // 화면 전환
@@ -381,14 +442,14 @@ class TypingSpeedTest {
         const words = wordData.splitIntoWords(this.testText);
         const typedWords = wordData.splitIntoWords(this.typedText);
 
-        this.wordCount = Math.max(words.length, typedWords.length);
+        this.wordCount = typedWords.length;
         this.correctWords = 0;
         this.incorrectWords = 0;
 
-        words.forEach((word, index) => {
-            if (typedWords[index] === word) {
+        typedWords.forEach((typedWord, index) => {
+            if (typedWord === words[index]) {
                 this.correctWords++;
-            } else if (index < typedWords.length) {
+            } else {
                 this.incorrectWords++;
             }
         });
@@ -442,50 +503,17 @@ class TypingSpeedTest {
             else Haptic.light();
         }
 
-        // 등급 결정
-        let grade = 'F';
-        let emoji = '😅';
-
-        if (this.wpm >= 100) {
-            grade = 'S';
-            emoji = '🚀';
-        } else if (this.wpm >= 80) {
-            grade = 'A';
-            emoji = '⭐';
-        } else if (this.wpm >= 60) {
-            grade = 'B';
-            emoji = '😊';
-        } else if (this.wpm >= 40) {
-            grade = 'C';
-            emoji = '👍';
-        } else if (this.wpm >= 20) {
-            grade = 'D';
-            emoji = '💪';
-        } else {
-            grade = 'F';
-            emoji = '😅';
-        }
-
-        // 상위 N% 계산 (실제로는 더 정교한 통계 필요)
-        const percentile = Math.max(5, 100 - Math.floor(this.wpm * 0.5));
-
-        // SFX based on grade
-        if (window.sfx) {
-            if (grade === 'S') window.sfx.play('grade_s');
-            else window.sfx.play('complete');
-        }
+        const emoji = this.accuracy >= 95 ? '⌨️' : '📝';
+        if (window.sfx) window.sfx.play('complete');
 
         // Confetti + floating WPM for good scores
         if (this.wpm >= 60) this.spawnConfetti();
-        if (this.wpm >= 40) this.showFloatingWpm(this.wpm, grade);
+        if (this.wpm >= 40) this.showFloatingWpm(this.wpm);
 
         // UI 업데이트
         this.resultEmoji.textContent = emoji;
         this.resultTitle.setAttribute('data-i18n', 'result.title');
         this.resultTitle.textContent = i18n.t('result.title');
-        this.resultGrade.textContent = grade;
-        this.resultPercentile.innerHTML = `${i18n.t('result.percentile')}: <strong>${(i18n.t('result.top') || 'Top')} ${percentile}%</strong>`;
-
         this.resultWpm.parentElement.innerHTML = `
             <div class="result-stat-value">${this.wpm}</div>
             <div class="result-stat-label" data-i18n="result.wpm">${i18n.t('result.wpm')}</div>
@@ -531,27 +559,11 @@ class TypingSpeedTest {
             }
         }
 
-        // Inject rewarded ad button for 2x WPM score
-        if (typeof GameAds !== 'undefined') {
-            const originalWpm = this.wpm;
-            GameAds.injectRewardButton({
-                container: '#result-screen',
-                label: '📺 Watch Ad for 2x WPM Score',
-                onReward: () => {
-                    this.wpm = originalWpm * 2;
-                    const wpmEl = document.querySelector('#result-screen .result-stat-value');
-                    if (wpmEl) wpmEl.textContent = this.wpm;
-                    // Update best WPM if doubled score is higher
-                    const prevBest = parseInt(localStorage.getItem('typing_bestWPM') || '0', 10);
-                    if (this.wpm > prevBest) localStorage.setItem('typing_bestWPM', this.wpm.toString());
-                }
-            });
-        }
     }
 
     shareResult() {
-        const shareTemplate = window.i18n?.t('share.text') || 'Typing Speed: {wpm} WPM / Accuracy: {accuracy}% (Grade: {grade}) - Try it!';
-        const text = shareTemplate.replace('{wpm}', this.wpm).replace('{accuracy}', this.accuracy.toFixed(1)).replace('{grade}', this.getGrade());
+        const shareTemplate = window.i18n?.t('share.text') || 'Typing Speed: {wpm} WPM / Accuracy: {accuracy}% - Try it!';
+        const text = shareTemplate.replace('{wpm}', this.wpm).replace('{accuracy}', this.accuracy.toFixed(1));
         const url = window.location.href;
 
         // 웹 공유 API 사용 (지원하는 경우)
@@ -560,23 +572,16 @@ class TypingSpeedTest {
                 title: window.i18n?.t('share.title') || 'Typing Speed Test',
                 text: text,
                 url: url
-            }).catch(() => { /* 사용자가 취소한 경우 */ });
+            }).then(() => typingTrack('typing_test_share', { share_method: 'native' }))
+              .catch(() => { /* 사용자가 취소한 경우 */ });
         } else {
             // 폴백: 클립보드 복사
             const shareText = `${text}\n${url}`;
             navigator.clipboard.writeText(shareText).then(() => {
                 alert(i18n.t('result.copied'));
+                typingTrack('typing_test_share', { share_method: 'clipboard' });
             });
         }
-    }
-
-    getGrade() {
-        if (this.wpm >= 100) return 'S';
-        if (this.wpm >= 80) return 'A';
-        if (this.wpm >= 60) return 'B';
-        if (this.wpm >= 40) return 'C';
-        if (this.wpm >= 20) return 'D';
-        return 'F';
     }
 
     restartGame() {
@@ -586,9 +591,10 @@ class TypingSpeedTest {
         this.startTime = null;
         this.endTime = null;
         this.testStarted = false;
+        this.startEventSent = false;
+        this.completeEventSent = false;
         if (this.timerInterval) clearInterval(this.timerInterval);
 
-        if (typeof GameAds !== 'undefined') GameAds.removeRewardButton('#result-screen');
         this.resultScreen.classList.remove('active');
         this.startScreen.classList.add('active');
     }
@@ -619,9 +625,9 @@ class TypingSpeedTest {
         }, 1200);
     }
 
-    showFloatingWpm(wpm, grade) {
+    showFloatingWpm(wpm) {
         const el = document.createElement('div');
-        el.textContent = `${wpm} WPM — ${grade}`;
+        el.textContent = `${wpm} WPM`;
         el.style.cssText = 'position:fixed;top:25%;left:50%;transform:translateX(-50%);font-size:28px;font-weight:bold;color:#f39c12;z-index:9999;pointer-events:none;text-shadow:0 0 10px rgba(243,156,18,0.5);opacity:1;transition:all 1.2s ease-out;';
         document.body.appendChild(el);
         requestAnimationFrame(() => {
@@ -651,16 +657,6 @@ class TypingSpeedTest {
 // Shake animation CSS
 (function(){const s=document.createElement('style');s.textContent='@keyframes ts-shake{0%,100%{transform:translateX(0)}20%{transform:translateX(-6px)}40%{transform:translateX(6px)}60%{transform:translateX(-4px)}80%{transform:translateX(4px)}}';document.head.appendChild(s);})();
 
-// Google Analytics 4
-function initGA() {
-    if (window.gtag) {
-        gtag('event', 'page_view', {
-            page_path: '/typing-speed/',
-            page_title: '타이핑 속도 테스트'
-        });
-    }
-}
-
 // 앱 초기화
 async function initApp() {
     // Loader 표시
@@ -677,9 +673,6 @@ async function initApp() {
                 // SW 등록 실패는 무시
             });
         }
-
-        // GA 초기화
-        initGA();
 
         // 앱 인스턴스 생성
         window.app = new TypingSpeedTest();

@@ -61,24 +61,51 @@ const SENTENCE_POOL_KO = [
     "한 번의 실패가 모든 것을 끝내지는 않는다."
 ];
 
+const WORD_POOL_ES = [
+    'de', 'la', 'que', 'el', 'en', 'y', 'a', 'los', 'se', 'del',
+    'las', 'un', 'por', 'con', 'no', 'una', 'su', 'para', 'es', 'al',
+    'lo', 'como', 'más', 'pero', 'sus', 'le', 'ya', 'o', 'este', 'sí',
+    'porque', 'esta', 'entre', 'cuando', 'muy', 'sin', 'sobre', 'también', 'me', 'hasta',
+    'hay', 'donde', 'quien', 'desde', 'todo', 'nos', 'durante', 'todos', 'uno', 'les',
+    'tiempo', 'vida', 'trabajo', 'día', 'mundo', 'parte', 'casa', 'forma', 'lugar', 'persona',
+    'teclado', 'escribir', 'palabra', 'texto', 'práctica', 'precisión', 'ritmo', 'dedos', 'pantalla', 'espacio',
+    'inicio', 'final', 'rápido', 'lento', 'mejor', 'nuevo', 'bueno', 'mismo', 'hacer', 'puede'
+];
+
+const SENTENCE_POOL_ES = [
+    'La práctica breve y constante ayuda a escribir con un ritmo más cómodo.',
+    'La precisión importa más que correr y corregir muchos errores después.',
+    'Mantén las manos relajadas y deja que cada palabra llegue a su tiempo.',
+    'Un teclado cómodo y una postura neutral hacen más agradable la sesión.',
+    'Mira la pantalla, respira con calma y escribe una frase cada vez.',
+    'Repite la misma prueba para comparar tu propio resultado en condiciones parecidas.',
+    'Los espacios y los signos también forman parte de una escritura precisa.',
+    'Empieza despacio y aumenta el ritmo solo cuando mantengas el control.',
+    'Una pausa corta puede ser útil si notas tensión en manos o muñecas.',
+    'Tu resultado describe esta sesión y no una posición frente a otras personas.'
+];
+
 class WordData {
     constructor() {
         this.wordPool = WORD_POOL;
         this.sentencePool = SENTENCE_POOL;
         this.sentencePoolKo = SENTENCE_POOL_KO;
+        this.wordPools = { en: WORD_POOL, es: WORD_POOL_ES };
+        this.sentencePools = { en: SENTENCE_POOL, ko: SENTENCE_POOL_KO, es: SENTENCE_POOL_ES };
     }
 
-    getRandomWords(count = 30) {
+    getRandomWords(count = 30, language = 'en') {
+        const pool = this.wordPools[language] || this.wordPool;
         const words = [];
         for (let i = 0; i < count; i++) {
-            const randomIndex = Math.floor(Math.random() * this.wordPool.length);
-            words.push(this.wordPool[randomIndex]);
+            const randomIndex = Math.floor(Math.random() * pool.length);
+            words.push(pool[randomIndex]);
         }
         return words.join(' ');
     }
 
-    getRandomSentences(count = 3, isKorean = false) {
-        const pool = isKorean ? this.sentencePoolKo : this.sentencePool;
+    getRandomSentences(count = 3, language = 'en') {
+        const pool = this.sentencePools[language] || this.sentencePool;
         const sentences = [];
         const selected = new Set();
 

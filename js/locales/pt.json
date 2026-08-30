@@ -25,8 +25,6 @@
   },
   "result": {
     "title": "Teste concluído!",
-    "percentile": "Top N%",
-    "top": "Top",
     "wpm": "WPM",
     "accuracy": "Precisão",
     "combo": "Melhor combo",
@@ -39,7 +37,7 @@
     "title": "Experimente também"
   },
   "share": {
-    "text": "Velocidade de digitação: {wpm} WPM / Precisão: {accuracy}% (Nota: {grade}) - Tente!",
+    "text": "Velocidade de digitação: {wpm} WPM / Precisão: {accuracy}% - Tente!",
     "title": "Teste de velocidade de digitação"
   },
   "difficulty.title": "Escolha a dificuldade",

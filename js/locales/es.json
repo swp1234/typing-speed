@@ -25,8 +25,6 @@
   },
   "result": {
     "title": "¡Prueba completada!",
-    "percentile": "Top N%",
-    "top": "Top",
     "wpm": "WPM",
     "accuracy": "Precisión",
     "combo": "Mejor combo",
@@ -39,7 +37,7 @@
     "title": "Prueba también"
   },
   "share": {
-    "text": "Velocidad de escritura: {wpm} WPM / Precisión: {accuracy}% (Calificación: {grade}) - ¡Inténtalo!",
+    "text": "Velocidad de escritura: {wpm} WPM / Precisión: {accuracy}% - ¡Inténtalo!",
     "title": "Prueba de velocidad de escritura"
   },
   "difficulty.title": "Elige dificultad",
