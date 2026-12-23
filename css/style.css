@@ -128,7 +128,7 @@ body {
 
 /* 언어 선택기 */
 .language-selector {
-    position: fixed;
+    position: absolute;
     top: 15px;
     right: 15px;
     z-index: 1000;
@@ -869,7 +869,7 @@ button {
 
 /* Theme Toggle Button */
 .theme-toggle {
-    position: fixed;
+    position: absolute;
     top: 12px;
     right: 62px;
     z-index: 1000;
