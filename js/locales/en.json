@@ -53,5 +53,9 @@
     "devQuiz": "Dev Quiz",
     "wordGuess": "Word Guess",
     "wordScramble": "Word Scramble"
+  },
+  "head": {
+    "title": "Typing Speed Test - Check Your WPM Free | DopaBrain",
+    "description": "Measure your typing speed in WPM with accuracy tracking. Free online typing test with word and sentence modes. Improve your keyboard skills on DopaBrain!"
   }
 }

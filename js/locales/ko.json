@@ -53,5 +53,9 @@
     "devQuiz": "개발자 퀴즈",
     "wordGuess": "단어 맞추기",
     "wordScramble": "단어 섞기"
+  },
+  "head": {
+    "title": "타이핑 속도 테스트 | DopaBrain",
+    "description": "WPM 측정 게임. 가입 없이 브라우저에서 무료로 이용할 수 있어요."
   }
 }

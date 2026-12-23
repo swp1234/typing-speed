@@ -53,5 +53,9 @@
     "devQuiz": "Quiz de programación",
     "wordGuess": "Adivina la palabra",
     "wordScramble": "Sopa de letras"
+  },
+  "head": {
+    "title": "Prueba de Velocidad de Escritura | DopaBrain",
+    "description": "Juego de medición WPM. Gratis en tu navegador y sin registro."
   }
 }

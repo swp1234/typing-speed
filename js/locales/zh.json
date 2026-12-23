@@ -53,5 +53,9 @@
     "devQuiz": "开发者测验",
     "wordGuess": "猜单词",
     "wordScramble": "单词拼图"
+  },
+  "head": {
+    "title": "打字速度测试 | DopaBrain",
+    "description": "WPM测量游戏。 无需注册，在浏览器中免费使用。"
   }
 }

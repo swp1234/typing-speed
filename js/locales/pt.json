@@ -53,5 +53,9 @@
     "devQuiz": "Quiz de programação",
     "wordGuess": "Adivinhe a palavra",
     "wordScramble": "Embaralha palavras"
+  },
+  "head": {
+    "title": "Teste de Velocidade de Digitação | DopaBrain",
+    "description": "Jogo de medição WPM. Grátis no navegador e sem cadastro."
   }
 }

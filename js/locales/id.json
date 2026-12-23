@@ -53,5 +53,9 @@
     "devQuiz": "Kuis developer",
     "wordGuess": "Tebak kata",
     "wordScramble": "Acak kata"
+  },
+  "head": {
+    "title": "Tes Kecepatan Mengetik | DopaBrain",
+    "description": "Game pengukuran WPM. Gratis di browser, tanpa mendaftar."
   }
 }

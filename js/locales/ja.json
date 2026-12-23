@@ -53,5 +53,9 @@
     "devQuiz": "開発者クイズ",
     "wordGuess": "単語当て",
     "wordScramble": "ワードスクランブル"
+  },
+  "head": {
+    "title": "タイピング速度テスト | DopaBrain",
+    "description": "WPM測定ゲーム。 登録不要、ブラウザで無料で使えます。"
   }
 }

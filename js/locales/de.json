@@ -53,5 +53,9 @@
     "devQuiz": "Entwickler-Quiz",
     "wordGuess": "Wörter raten",
     "wordScramble": "Wörter-Scramble"
+  },
+  "head": {
+    "title": "Schreibgeschwindigkeitstest | DopaBrain",
+    "description": "WPM-Messspiel. Kostenlos im Browser, ohne Anmeldung."
   }
 }

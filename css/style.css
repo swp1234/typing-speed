@@ -238,6 +238,10 @@ body {
 }
 
 /* 시작 화면 */
+.start-screen:not(.active) {
+    display: none;
+}
+
 .start-screen {
     text-align: center;
 }

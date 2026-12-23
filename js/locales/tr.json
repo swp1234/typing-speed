@@ -53,5 +53,9 @@
     "devQuiz": "Geliştirici quiz",
     "wordGuess": "Kelime tahmin",
     "wordScramble": "Kelime karıştırma"
+  },
+  "head": {
+    "title": "Yazma Hızı Testi | DopaBrain",
+    "description": "WPM ölçüm oyunu. Tarayıcıda ücretsiz, kayıt gerekmez."
   }
 }

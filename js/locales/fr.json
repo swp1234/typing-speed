@@ -53,5 +53,9 @@
     "devQuiz": "Quiz développeur",
     "wordGuess": "Devinez le mot",
     "wordScramble": "Mots mélangés"
+  },
+  "head": {
+    "title": "Test de Vitesse de Saisie | DopaBrain",
+    "description": "Jeu de mesure WPM. Gratuit dans le navigateur, sans inscription."
   }
 }
