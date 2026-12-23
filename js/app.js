@@ -117,7 +117,7 @@ class TypingSpeedTest {
         // Theme toggle
         const themeToggle = document.getElementById('theme-toggle');
         if (themeToggle) {
-            const savedTheme = localStorage.getItem('theme') || 'dark';
+            const savedTheme = localStorage.getItem('theme') || 'light';
             document.documentElement.setAttribute('data-theme', savedTheme);
             themeToggle.textContent = savedTheme === 'light' ? '🌙' : '☀️';
             themeToggle.addEventListener('click', () => {

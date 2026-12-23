@@ -54,6 +54,9 @@ class I18n {
     t(key) {
         const keys = key.split('.');
         let value = this.translations[this.currentLang];
+        // "mode.word.desc" is stored as mode["word.desc"] because mode.word is itself a label.
+        const direct = value && value[keys[0]] && value[keys[0]][keys.slice(1).join('.')];
+        if (typeof direct === 'string') return direct;
 
         for (const k of keys) {
             if (value && typeof value === 'object') {
