@@ -85,7 +85,8 @@ class I18n {
         // data-i18n 속성을 가진 모든 요소 업데이트
         document.querySelectorAll('[data-i18n]').forEach(element => {
             const key = element.getAttribute('data-i18n');
-            element.textContent = this.t(key);
+            if ('placeholder' in element) element.placeholder = this.t(key);
+            else element.textContent = this.t(key);
         });
 
         // 언어 메뉴 활성 상태 업데이트

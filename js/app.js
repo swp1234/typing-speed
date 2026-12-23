@@ -400,7 +400,8 @@ class TypingSpeedTest {
             displayHTML += `<span class="${className}">${word}</span>`;
         });
 
-        this.typingDisplay.innerHTML = displayHTML;
+        // Spaces between words let the line wrap on narrow screens.
+        this.typingDisplay.innerHTML = displayHTML.replace(/<\/span>/g, '</span> ');
 
         // 진행도 업데이트
         const progress = (typedWords.length / words.length) * 100;
