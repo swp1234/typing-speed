@@ -57,5 +57,11 @@
   "head": {
     "title": "Tes Kecepatan Mengetik | DopaBrain",
     "description": "Game pengukuran WPM. Gratis di browser, tanpa mendaftar."
+  },
+  "help": {
+    "title": "Cara kecepatan mengetik dihitung",
+    "p1": "WPM berarti kata per menit. Lima karakter dihitung sebagai satu kata, lalu hasilnya dikurangi sesuai akurasi, jadi mengetik cepat dengan banyak salah nilainya lebih rendah daripada mengetik stabil.",
+    "p2": "Mode Kata memakai batas waktu: 90 detik untuk Mudah, 60 untuk Normal, dan 30 untuk Sulit. Mode Kalimat meminta Anda menyelesaikan kalimat yang tampil, lebih mirip menulis sehari-hari.",
+    "p3": "Agar lebih cepat, pelankan dulu sampai hampir tanpa salah, lihat teksnya dan bukan tombolnya, lalu berlatih beberapa menit setiap kali. Bandingkan hanya hasil dari mode, tingkat, dan keyboard yang sama."
   }
 }

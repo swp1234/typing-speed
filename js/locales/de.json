@@ -57,5 +57,11 @@
   "head": {
     "title": "Schreibgeschwindigkeitstest | DopaBrain",
     "description": "WPM-Messspiel. Kostenlos im Browser, ohne Anmeldung."
+  },
+  "help": {
+    "title": "So wird dein Tipptempo berechnet",
+    "p1": "WPM steht für Wörter pro Minute. Fünf Zeichen zählen als ein Wort, und das Ergebnis sinkt mit der Genauigkeit. Schnelles Tippen mit vielen Fehlern bringt also weniger als gleichmäßiges Tippen.",
+    "p2": "Im Wortmodus läuft die Uhr: 90 Sekunden bei Leicht, 60 bei Normal und 30 bei Schwer. Im Satzmodus tippst du die gezeigten Sätze zu Ende, was dem Alltag näher kommt.",
+    "p3": "Zum Üben erst so langsam tippen, dass kaum Fehler passieren, auf den Text statt auf die Tasten schauen und jeweils ein paar Minuten trainieren. Vergleiche nur Ergebnisse mit gleichem Modus, gleicher Stufe und gleicher Tastatur."
   }
 }

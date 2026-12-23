@@ -57,5 +57,11 @@
   "head": {
     "title": "Teste de Velocidade de Digitação | DopaBrain",
     "description": "Jogo de medição WPM. Grátis no navegador e sem cadastro."
+  },
+  "help": {
+    "title": "Como sua velocidade de digitação é calculada",
+    "p1": "WPM significa palavras por minuto. Cada cinco caracteres contam como uma palavra, e o resultado cai conforme a precisão; por isso, digitar rápido com muitos erros rende menos do que digitar com constância.",
+    "p2": "O modo palavras é contra o relógio: 90 segundos no fácil, 60 no normal e 30 no difícil. O modo frases pede que você complete os textos exibidos, algo mais próximo da escrita do dia a dia.",
+    "p3": "Para melhorar, diminua o ritmo até quase não errar, olhe para o texto e não para as teclas e pratique alguns minutos por vez. Compare apenas resultados do mesmo modo, dificuldade e teclado."
   }
 }

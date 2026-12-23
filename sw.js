@@ -1,5 +1,5 @@
 // Typing Speed Test - Service Worker
-const CACHE_NAME = 'typing-speed-v8-brain-theme';
+const CACHE_NAME = 'typing-speed-v9-brain-theme';
 const urlsToCache = [
     './',
     './index.html',

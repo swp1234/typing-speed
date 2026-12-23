@@ -6,7 +6,6 @@
     <meta name="robots" content="max-image-preview:large">
     <meta name="description" data-i18n="head.description" content="Measure your typing speed in WPM with accuracy tracking. Free online typing test with word and sentence modes. Improve your keyboard skills on DopaBrain!">
     <meta name="dateModified" content="2026-08-30">
-    <meta name="keywords" content="타이핑 게임, 타이핑 테스트, WPM, 속도 측정, 타이핑 연습, 키보드 게임, 재미있는 게임">
     <meta name="theme-color" content="#3498db">
     <title data-i18n="head.title">Typing Speed Test - Check Your WPM Free | DopaBrain</title>
     <link rel="canonical" href="https://dopabrain.com/typing-speed/">
@@ -31,26 +30,15 @@
     <meta property="og:image:width" content="512">
     <meta property="og:image:height" content="512">
     <meta property="og:image:type" content="image/png">
-    <meta property="og:locale" content="ko_KR">
-    <meta property="og:locale:alternate" content="en_US">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:locale:alternate" content="ko_KR">
     <meta property="og:locale:alternate" content="ja_JP">
     <meta property="og:locale:alternate" content="zh_CN">
     <meta property="og:locale:alternate" content="hi_IN">
     <meta property="og:locale:alternate" content="ru_RU">
     <!-- hreflang for multilingual SEO -->
-    <link rel="alternate" hreflang="ko" href="https://dopabrain.com/typing-speed/?lang=ko">
-    <link rel="alternate" hreflang="en" href="https://dopabrain.com/typing-speed/">
-    <link rel="alternate" hreflang="zh" href="https://dopabrain.com/typing-speed/?lang=zh">
-    <link rel="alternate" hreflang="hi" href="https://dopabrain.com/typing-speed/?lang=hi">
-    <link rel="alternate" hreflang="ru" href="https://dopabrain.com/typing-speed/?lang=ru">
-    <link rel="alternate" hreflang="ja" href="https://dopabrain.com/typing-speed/?lang=ja">
-    <link rel="alternate" hreflang="es" href="https://dopabrain.com/typing-speed/?lang=es">
-    <link rel="alternate" hreflang="pt" href="https://dopabrain.com/typing-speed/?lang=pt">
-    <link rel="alternate" hreflang="id" href="https://dopabrain.com/typing-speed/?lang=id">
-    <link rel="alternate" hreflang="tr" href="https://dopabrain.com/typing-speed/?lang=tr">
-    <link rel="alternate" hreflang="de" href="https://dopabrain.com/typing-speed/?lang=de">
-    <link rel="alternate" hreflang="fr" href="https://dopabrain.com/typing-speed/?lang=fr">
-    <link rel="alternate" hreflang="x-default" href="https://dopabrain.com/typing-speed/">
+<link rel="alternate" hreflang="en" href="https://dopabrain.com/typing-speed/">
+<link rel="alternate" hreflang="x-default" href="https://dopabrain.com/typing-speed/">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Typing Speed Test - Check Your WPM Free">
     <meta name="twitter:description" content="How many words can you type accurately in 60 seconds? Free test!">
@@ -100,16 +88,17 @@
   <link rel="stylesheet" id="dopabrain-theme-d-css" href="/portal/css/theme-d.css?v=20261223c">
   <link rel="stylesheet" id="dopabrain-domains-css" href="/portal/css/domains.css?v=20261224">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Gowun+Batang:wght@700&family=Jua&family=Nanum+Myeongjo:wght@800&family=Gowun+Dodum&display=swap" media="print" onload="this.media='all'">
+<style>.db-help{max-width:640px;margin:32px auto;padding:0 16px;text-align:left;line-height:1.7;font-size:15px;color:inherit}.db-help h2{font-size:18px;line-height:1.4;margin:0 0 8px;color:inherit}.db-help p{margin:0 0 12px;color:inherit}</style>
 </head>
 <body data-typing-speed-contract="2026-08-30">
     <!-- Skip to main content link for keyboard users -->
-    <a href="#main-content" class="skip-link" data-i18n="app.skipLink">Skip to main</a>
+    <a href="#main-content" class="skip-link" data-i18n="app.skipLink">Skip to content</a>
 
     <div class="app-loader" id="app-loader">
         <div class="loader-content">
             <div class="loader-emoji">⌨️</div>
             <div class="loader-spinner"></div>
-            <div class="loader-text" data-i18n="app.loading">로딩 중...</div>
+            <div class="loader-text" data-i18n="app.loading">Loading...</div>
         </div>
     </div>
 
@@ -145,31 +134,29 @@
         <div class="header">
             <h1 class="app-title">
                 <span class="app-emoji">⌨️</span>
-                <span data-i18n="app.title">타이핑 속도 테스트</span>
+                <span data-i18n="app.title">Typing Speed Test</span>
             </h1>
-            <p class="app-subtitle" data-i18n="app.subtitle">당신의 WPM을 측정하세요</p>
+            <p class="app-subtitle" data-i18n="app.subtitle">Measure your WPM</p>
         </div>
 
         <div class="main-content">
             <!-- Start Screen -->
             <div id="start-screen" class="start-screen active">
-                <div class="dx-stage" aria-hidden="true"><img class="dx-char" src="/portal/img/domains/brain/typing-speed.svg" alt="" width="240" height="180"></div><div class="info-box" data-i18n="start.info">
-                    두 가지 모드에서 당신의 타이핑 속도를 테스트하세요!
-                </div>
+                <div class="dx-stage" aria-hidden="true"><img class="dx-char" src="/portal/img/domains/brain/typing-speed.svg" alt="" width="240" height="180"></div><div class="info-box" data-i18n="start.info">Test your typing speed in two different modes!</div>
 
                 <div class="mode-grid">
                     <!-- Word Mode -->
                     <button type="button" class="mode-card" data-mode="word">
                         <div class="mode-emoji">🎯</div>
-                        <div class="mode-title" data-i18n="mode.word">단어 모드</div>
-                        <div class="mode-desc" data-i18n="mode.word.desc">60초 동안 단어 타이핑</div>
+                        <div class="mode-title" data-i18n="mode.word">Word Mode</div>
+                        <div class="mode-desc" data-i18n="mode.word.desc">Type words for 60 seconds</div>
                     </button>
 
                     <!-- Sentence Mode -->
                     <button type="button" class="mode-card" data-mode="sentence">
                         <div class="mode-emoji">📝</div>
-                        <div class="mode-title" data-i18n="mode.sentence">문장 모드</div>
-                        <div class="mode-desc" data-i18n="mode.sentence.desc">정해진 문장 완성하기</div>
+                        <div class="mode-title" data-i18n="mode.sentence">Sentence Mode</div>
+                        <div class="mode-desc" data-i18n="mode.sentence.desc">Complete the given sentences</div>
                     </button>
                 </div>
 
@@ -197,19 +184,20 @@
 
                 <div class="stats-summary">
                     <div class="stat-row">
-                        <span class="stat-label" data-i18n="stats.lastWpm">마지막 WPM</span>
+                        <span class="stat-label" data-i18n="stats.lastWpm">Last WPM</span>
                         <span class="stat-value" id="last-wpm">-</span>
                     </div>
                     <div class="stat-row">
-                        <span class="stat-label" data-i18n="stats.lastAccuracy">마지막 정확도</span>
+                        <span class="stat-label" data-i18n="stats.lastAccuracy">Last Accuracy</span>
                         <span class="stat-value" id="last-accuracy">-</span>
                     </div>
                     <div class="stat-row">
-                        <span class="stat-label" data-i18n="stats.bestWpm">최고 WPM</span>
+                        <span class="stat-label" data-i18n="stats.bestWpm">Best WPM</span>
                         <span class="stat-value" id="best-wpm">-</span>
                     </div>
                 </div>
-            </div>
+            <section class="db-help" aria-labelledby="help-title"><h2 id="help-title" data-i18n="help.title">How your typing speed is worked out</h2><p data-i18n="help.p1">WPM means words per minute. One word is counted as five characters, and the result is lowered by your accuracy, so fast typing with many mistakes scores less than steady typing.</p><p data-i18n="help.p2">Word Mode gives you single words against the clock: 90 seconds on Easy, 60 on Normal and 30 on Hard. Sentence Mode asks you to finish the sentences shown, which is closer to everyday writing.</p><p data-i18n="help.p3">To improve, slow down until you make almost no mistakes, keep your eyes on the text instead of the keys, and practise for a few minutes at a time. Compare results only from the same mode, difficulty and keyboard.</p></section>
+</div>
 
             <!-- Game Screen -->
             <div id="game-screen" class="game-screen">
@@ -239,22 +227,20 @@
                         type="text"
                         class="typing-input"
                         id="typing-input"
-                        placeholder="여기서 타이핑을 시작하세요..."
+                        placeholder="Start typing here..."
                         data-i18n="game.placeholder"
                         autocomplete="off"
                         spellcheck="false"
                     >
                 </div>
 
-                <div class="info-box" data-i18n="game.info">
-                    정확하게 타이핑하는 것이 빠르게 타이핑하는 것보다 중요합니다!
-                </div>
+                <div class="info-box" data-i18n="game.info">Accuracy is more important than speed!</div>
             </div>
 
             <!-- Result Screen -->
             <div id="result-screen" class="result-screen">
                 <div class="result-emoji" id="result-emoji">⭐</div>
-                <div class="result-title" id="result-title" data-i18n="result.title">테스트 완료!</div>
+                <div class="result-title" id="result-title" data-i18n="result.title">Test Complete!</div>
                 <div class="result-stats">
                     <div class="result-stat">
                         <div class="result-stat-value" id="result-wpm">0</div>
@@ -270,17 +256,11 @@
                     </div>
                 </div>
 
-                <button class="share-button" id="share-button" data-i18n="result.share">
-                    🔗 결과 공유하기
-                </button>
+                <button class="share-button" id="share-button" data-i18n="result.share">🔗 Share Result</button>
 
                 <div class="button-group">
-                    <button class="btn" id="restart-button" data-i18n="result.restart">
-                        다시 도전
-                    </button>
-                    <button class="btn btn-secondary" id="back-button" data-i18n="result.back">
-                        메뉴로
-                    </button>
+                    <button class="btn" id="restart-button" data-i18n="result.restart">Try Again</button>
+                    <button class="btn btn-secondary" id="back-button" data-i18n="result.back">Back to Menu</button>
                 </div>
             </div>
         </div>

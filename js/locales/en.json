@@ -57,5 +57,11 @@
   "head": {
     "title": "Typing Speed Test - Check Your WPM Free | DopaBrain",
     "description": "Measure your typing speed in WPM with accuracy tracking. Free online typing test with word and sentence modes. Improve your keyboard skills on DopaBrain!"
+  },
+  "help": {
+    "title": "How your typing speed is worked out",
+    "p1": "WPM means words per minute. One word is counted as five characters, and the result is lowered by your accuracy, so fast typing with many mistakes scores less than steady typing.",
+    "p2": "Word Mode gives you single words against the clock: 90 seconds on Easy, 60 on Normal and 30 on Hard. Sentence Mode asks you to finish the sentences shown, which is closer to everyday writing.",
+    "p3": "To improve, slow down until you make almost no mistakes, keep your eyes on the text instead of the keys, and practise for a few minutes at a time. Compare results only from the same mode, difficulty and keyboard."
   }
 }

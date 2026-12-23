@@ -57,5 +57,11 @@
   "head": {
     "title": "Yazma Hızı Testi | DopaBrain",
     "description": "WPM ölçüm oyunu. Tarayıcıda ücretsiz, kayıt gerekmez."
+  },
+  "help": {
+    "title": "Yazma hızınız nasıl hesaplanır",
+    "p1": "WPM, dakikadaki kelime sayısıdır. Her beş karakter bir kelime sayılır ve sonuç doğruluğa göre düşürülür; bu yüzden çok hatalı hızlı yazmak, düzenli yazmaktan daha az puan getirir.",
+    "p2": "Kelime modu süreye karşıdır: kolayda 90, normalde 60, zorda 30 saniye. Cümle modunda gösterilen cümleleri tamamlarsınız; bu, günlük yazmaya daha yakındır.",
+    "p3": "Gelişmek için neredeyse hiç hata yapmayacak kadar yavaşlayın, tuşlara değil metne bakın ve her seferinde birkaç dakika çalışın. Yalnızca aynı mod, zorluk ve klavyedeki sonuçları karşılaştırın."
   }
 }

@@ -57,5 +57,11 @@
   "head": {
     "title": "Prueba de Velocidad de Escritura | DopaBrain",
     "description": "Juego de medición WPM. Gratis en tu navegador y sin registro."
+  },
+  "help": {
+    "title": "Cómo se calcula tu velocidad al escribir",
+    "p1": "WPM significa palabras por minuto. Cada cinco caracteres cuentan como una palabra y el resultado baja según tu precisión, así que escribir rápido con muchos errores puntúa menos que escribir con constancia.",
+    "p2": "El modo palabras va contrarreloj: 90 segundos en fácil, 60 en normal y 30 en difícil. El modo frases te pide completar los textos mostrados, algo más parecido a escribir a diario.",
+    "p3": "Para mejorar, baja el ritmo hasta casi no fallar, mira el texto y no las teclas, y practica unos minutos cada vez. Compara solo resultados con el mismo modo, dificultad y teclado."
   }
 }
