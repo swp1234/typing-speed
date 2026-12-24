@@ -74,7 +74,9 @@
   let composing = "";
   function settled() {
     const value = box.value;
-    return ["ko", "zh", "ja", "hi"].includes(textLang()) && composing && value.endsWith(composing) ? value.slice(0, -composing.length) : value;
+    if (["ko", "zh", "ja", "hi"].includes(textLang()) && composing && value.endsWith(composing)) return value.slice(0, -composing.length);
+    // Safari types Korean without composition events, and the last syllable can still change until the next key.
+    return textLang() === "ko" ? value.replace(/[ㄱ-ㅣ가-힣]$/, "") : value;
   }
   function judge(value) {
     const target = plain(sentence()), result = compare(target, plain(value));
@@ -95,7 +97,7 @@
     return typed.length > target.length + 1 || typed.length >= target.length * 0.85 && typed.at(-1) === target.at(-1);
   }
   function nextLine() {
-    judge(box.value);
+    judge(box.value.at(-1) === plain(sentence()).at(-1) ? box.value : settled());
     run.good += run.now;
     run.now = run.bad = 0;
     run.marks = [];
@@ -130,7 +132,7 @@
     clearInterval(timer);
     judge(settled());
     // A syllable that is already right counts even if the keyboard has not closed it.
-    if (composing && textLang() === "ko" && compare(plain(sentence()), plain(box.value)).bad === run.bad) judge(box.value);
+    if (textLang() === "ko" && compare(plain(sentence()), plain(box.value)).bad === run.bad) judge(box.value);
     while (run.trail.length < 10) run.trail.push(total());
     run.phase = "over";
     run.speed = speedNow(saved.seconds);

@@ -1,11 +1,11 @@
-const CACHE_NAME = 'typing-speed-v10-train';
+const CACHE_NAME = 'typing-speed-v11-hangul';
 const SCOPE = '/typing-speed/';
 const ASSETS = [
   SCOPE,
   SCOPE + 'css/style.css?v=20261225',
   SCOPE + 'js/i18n.js?v=20261225',
   SCOPE + 'js/texts.js?v=20261225',
-  SCOPE + 'js/app.js?v=20261225',
+  SCOPE + 'js/app.js?v=20261225b',
   SCOPE + 'manifest.json',
   SCOPE + 'icon-192.svg'
 ];
