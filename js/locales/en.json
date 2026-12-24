@@ -1,67 +1,63 @@
 {
-  "app": {
-    "title": "Typing Speed Test",
-    "subtitle": "Measure your WPM",
-    "loading": "Loading...",
-    "skipLink": "Skip to content"
-  },
-  "start": {
-    "info": "Test your typing speed in two different modes!"
-  },
-  "mode": {
-    "word": "Word Mode",
-    "word.desc": "Type words for 60 seconds",
-    "sentence": "Sentence Mode",
-    "sentence.desc": "Complete given sentences"
-  },
-  "stats": {
-    "lastWpm": "Last WPM",
-    "lastAccuracy": "Last Accuracy",
-    "bestWpm": "Best WPM"
-  },
-  "game": {
-    "placeholder": "Start typing here...",
-    "info": "Accuracy is more important than speed!"
-  },
-  "result": {
-    "title": "Test Complete!",
-    "wpm": "WPM",
-    "accuracy": "Accuracy",
-    "combo": "Best Combo",
-    "share": "🔗 Share Result",
-    "restart": "Try Again",
-    "back": "Back to Menu",
-    "copied": "Result copied to clipboard!"
-  },
-  "rec": {
-    "title": "Try These Too"
-  },
-  "share": {
-    "text": "Typing Speed: {wpm} WPM / Accuracy: {accuracy}% - Try it!",
-    "title": "Typing Speed Test"
-  },
-  "difficulty.title": "Select Difficulty",
-  "difficulty.easy": "Easy",
-  "difficulty.easy.desc": "90s / 20 words",
-  "difficulty.normal": "Normal",
-  "difficulty.normal.desc": "60s / 30 words",
-  "difficulty.hard": "Hard",
-  "difficulty.hard.desc": "30s / 40 words",
-  "related": {
-    "title": "More to Explore",
-    "reactionTest": "Reaction Test",
-    "devQuiz": "Dev Quiz",
-    "wordGuess": "Word Guess",
-    "wordScramble": "Word Scramble"
-  },
-  "head": {
-    "title": "Typing Speed Test - Check Your WPM Free | DopaBrain",
-    "description": "Measure your typing speed in WPM with accuracy tracking. Free online typing test with word and sentence modes. Improve your keyboard skills on DopaBrain!"
-  },
-  "help": {
-    "title": "How your typing speed is worked out",
-    "p1": "WPM means words per minute. One word is counted as five characters, and the result is lowered by your accuracy, so fast typing with many mistakes scores less than steady typing.",
-    "p2": "Word Mode gives you single words against the clock: 90 seconds on Easy, 60 on Normal and 30 on Hard. Sentence Mode asks you to finish the sentences shown, which is closer to everyday writing.",
-    "p3": "To improve, slow down until you make almost no mistakes, keep your eyes on the text instead of the keys, and practise for a few minutes at a time. Compare results only from the same mode, difficulty and keyboard."
-  }
+ "meta": {
+  "title": "Typing Speed Test - Check Your WPM Free | DopaBrain",
+  "description": "Copy short sentences for 30 seconds and see your WPM and accuracy. A free typing speed test that starts with your first key, no sign-up."
+ },
+ "app": {
+  "title": "Typing Speed Test"
+ },
+ "pick": {
+  "text": "Choose the text",
+  "time": "Choose the time",
+  "own": "English",
+  "english": "English",
+  "sec": "{n} s"
+ },
+ "play": {
+  "prompt": "Type here to start",
+  "unit": "WPM",
+  "speed": "Speed",
+  "accuracy": "Accuracy",
+  "time": "Time left",
+  "best": "Best {n}"
+ },
+ "end": {
+  "cars": "Your train has {n} cars",
+  "carOne": "Your train has one car",
+  "record": "New best!",
+  "missed": "Letters that slipped",
+  "studies": "In large studies, people typing English averaged 52 WPM on a computer and 36 WPM on a phone.",
+  "again": "Try again",
+  "empty": "No correct letters yet. Copy the sentence exactly as you see it."
+ },
+ "tip": {
+  "slow": "Try going a little slower. Less fixing usually makes you faster overall.",
+  "fade": "You slowed down toward the end. Start a touch slower to keep an even pace.",
+  "good": "Accurate and steady. To go faster, read one word ahead of your fingers."
+ },
+ "share": {
+  "button": "Share",
+  "copied": "Copied!",
+  "error": "The link was not copied. Copy the address from your browser.",
+  "text": "I got {n} on this typing speed test. How fast are you?"
+ },
+ "related": {
+  "title": "Try one of these next",
+  "animal": "Animal Personality Test",
+  "animalLine": "Find your inner animal",
+  "word": "Word Guess",
+  "snake": "Snake Game",
+  "mines": "Minesweeper"
+ },
+ "help": {
+  "title": "How your typing speed is measured",
+  "p1": "WPM means words per minute, and every five correct characters, spaces included, count as one word. Letters you fix still count as misses in your accuracy, so clean typing pays off.",
+  "p2": "The computer average of 52 WPM comes from a 2018 study of about 168,000 people, and the phone average of 36 WPM from a 2019 study of about 37,000. For progress, compare your own results on the same keyboard."
+ },
+ "ui": {
+  "skip": "Skip to content",
+  "theme": "Switch light or dark",
+  "lang": "Change language",
+  "home": "DopaBrain Home"
+ }
 }

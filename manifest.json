@@ -1,13 +1,13 @@
 {
-  "name": "타이핑 속도 테스트 - WPM 측정",
-  "short_name": "타이핑 테스트",
-  "description": "타이핑 속도를 측정하는 게임. WPM(분당 단어수)과 정확도를 테스트하세요!",
-  "start_url": ".",
+  "name": "Typing Speed Test",
+  "short_name": "Typing Speed",
+  "description": "Copy short sentences for 30 seconds and see your WPM and accuracy. A free typing speed test that starts with your first key, no sign-up.",
+  "start_url": "./",
   "display": "standalone",
-  "background_color": "#1a1a1a",
-  "theme_color": "#4CAF50",
+  "background_color": "#F7E3B0",
+  "theme_color": "#F7E3B0",
   "orientation": "portrait",
-  "lang": "ko",
+  "lang": "en",
   "dir": "ltr",
   "icons": [
     {
@@ -26,5 +26,6 @@
   "categories": [
     "games",
     "education"
-  ]
+  ],
+  "scope": "./"
 }

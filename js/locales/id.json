@@ -1,67 +1,63 @@
 {
-  "app": {
-    "title": "Tes kecepatan mengetik",
-    "subtitle": "Ukur WPM Anda",
-    "loading": "Memuat...",
-    "skipLink": "Lewati ke konten"
-  },
-  "start": {
-    "info": "Uji kecepatan mengetik Anda dalam dua mode berbeda!"
-  },
-  "mode": {
-    "word": "Mode kata",
-    "word.desc": "Ketik kata selama 60 detik",
-    "sentence": "Mode kalimat",
-    "sentence.desc": "Lengkapi kalimat yang diberikan"
-  },
-  "stats": {
-    "lastWpm": "WPM terakhir",
-    "lastAccuracy": "Akurasi terakhir",
-    "bestWpm": "WPM terbaik"
-  },
-  "game": {
-    "placeholder": "Mulai mengetik di sini...",
-    "info": "Akurasi lebih penting daripada kecepatan!"
-  },
-  "result": {
-    "title": "Tes selesai!",
-    "wpm": "WPM",
-    "accuracy": "Akurasi",
-    "combo": "Kombo terbaik",
-    "share": "🔗 Bagikan hasil",
-    "restart": "Coba lagi",
-    "back": "Kembali ke menu",
-    "copied": "Hasil disalin ke papan klip!"
-  },
-  "rec": {
-    "title": "Coba juga ini"
-  },
-  "share": {
-    "text": "Kecepatan mengetik: {wpm} WPM / Akurasi: {accuracy}% - Coba sekarang!",
-    "title": "Tes kecepatan mengetik"
-  },
-  "difficulty.title": "Pilih Kesulitan",
-  "difficulty.easy": "Mudah",
-  "difficulty.easy.desc": "90d / 20 kata",
-  "difficulty.normal": "Normal",
-  "difficulty.normal.desc": "60d / 30 kata",
-  "difficulty.hard": "Sulit",
-  "difficulty.hard.desc": "30d / 40 kata",
-  "related": {
-    "title": "Jelajahi lainnya",
-    "reactionTest": "Tes reaksi",
-    "devQuiz": "Kuis developer",
-    "wordGuess": "Tebak kata",
-    "wordScramble": "Acak kata"
-  },
-  "head": {
-    "title": "Tes Kecepatan Mengetik | DopaBrain",
-    "description": "Game pengukuran WPM. Gratis di browser, tanpa mendaftar."
-  },
-  "help": {
-    "title": "Cara kecepatan mengetik dihitung",
-    "p1": "WPM berarti kata per menit. Lima karakter dihitung sebagai satu kata, lalu hasilnya dikurangi sesuai akurasi, jadi mengetik cepat dengan banyak salah nilainya lebih rendah daripada mengetik stabil.",
-    "p2": "Mode Kata memakai batas waktu: 90 detik untuk Mudah, 60 untuk Normal, dan 30 untuk Sulit. Mode Kalimat meminta Anda menyelesaikan kalimat yang tampil, lebih mirip menulis sehari-hari.",
-    "p3": "Agar lebih cepat, pelankan dulu sampai hampir tanpa salah, lihat teksnya dan bukan tombolnya, lalu berlatih beberapa menit setiap kali. Bandingkan hanya hasil dari mode, tingkat, dan keyboard yang sama."
-  }
+ "meta": {
+  "title": "Tes Kecepatan Mengetik - Ukur KPM Gratis | DopaBrain",
+  "description": "Salin kalimat selama 30 detik, lalu lihat kata per menit dan akurasimu. Tes kecepatan mengetik gratis, tanpa daftar."
+ },
+ "app": {
+  "title": "Tes kecepatan mengetik"
+ },
+ "pick": {
+  "text": "Pilih teks",
+  "time": "Pilih waktu",
+  "own": "Indonesia",
+  "english": "Inggris",
+  "sec": "{n} dtk"
+ },
+ "play": {
+  "prompt": "Ketik di sini untuk mulai",
+  "unit": "KPM",
+  "speed": "Kecepatan",
+  "accuracy": "Akurasi",
+  "time": "Sisa waktu",
+  "best": "Terbaik {n}"
+ },
+ "end": {
+  "cars": "Keretamu punya {n} gerbong",
+  "carOne": "Keretamu punya satu gerbong",
+  "record": "Rekor baru!",
+  "missed": "Huruf yang meleset",
+  "studies": "Dalam penelitian besar, rata-rata mengetik bahasa Inggris adalah 52 di komputer dan 36 di ponsel.",
+  "again": "Coba lagi",
+  "empty": "Belum ada huruf yang benar. Salin kalimatnya persis seperti yang terlihat."
+ },
+ "tip": {
+  "slow": "Coba sedikit lebih pelan. Makin jarang memperbaiki, hasilnya makin cepat.",
+  "fade": "Kamu melambat di akhir. Mulailah sedikit lebih santai agar temponya rata.",
+  "good": "Akurat dan stabil. Supaya lebih cepat, baca satu kata di depan jarimu."
+ },
+ "share": {
+  "button": "Bagikan",
+  "copied": "Tersalin!",
+  "error": "Tautan tidak tersalin. Salin alamat dari peramban.",
+  "text": "Kecepatan mengetikku {n}. Kamu berapa?"
+ },
+ "related": {
+  "title": "Coba ini berikutnya",
+  "animal": "Tes Kepribadian Hewan",
+  "animalLine": "Temukan hewan batin Anda",
+  "word": "Tebak Kata Bahasa Inggris",
+  "snake": "Game Ular",
+  "mines": "Minesweeper"
+ },
+ "help": {
+  "title": "Cara kecepatanmu dihitung",
+  "p1": "KPM berarti kata per menit. Setiap lima karakter yang benar, termasuk spasi, dihitung satu kata. Salah ketik yang sudah diperbaiki tetap mengurangi akurasi.",
+  "p2": "Rata-rata 52 di komputer berasal dari penelitian tahun 2018 terhadap sekitar 168.000 orang, dan 36 di ponsel dari penelitian tahun 2019 terhadap sekitar 37.000 orang. Angka itu untuk teks bahasa Inggris. Untuk melihat kemajuan, bandingkan hasilmu di keyboard yang sama."
+ },
+ "ui": {
+  "skip": "Langsung ke konten",
+  "theme": "Ganti terang atau gelap",
+  "lang": "Ganti bahasa",
+  "home": "DopaBrain Beranda"
+ }
 }

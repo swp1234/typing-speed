@@ -1,67 +1,63 @@
 {
-  "app": {
-    "title": "Teste de velocidade de digitação",
-    "subtitle": "Meça seu WPM",
-    "loading": "Carregando...",
-    "skipLink": "Ir para o conteúdo"
-  },
-  "start": {
-    "info": "Teste sua velocidade de digitação em dois modos diferentes!"
-  },
-  "mode": {
-    "word": "Modo de palavras",
-    "word.desc": "Digite palavras por 60 segundos",
-    "sentence": "Modo de sentenças",
-    "sentence.desc": "Complete as sentenças dadas"
-  },
-  "stats": {
-    "lastWpm": "Último WPM",
-    "lastAccuracy": "Última precisão",
-    "bestWpm": "Melhor WPM"
-  },
-  "game": {
-    "placeholder": "Comece a digitar aqui...",
-    "info": "A precisão é mais importante que a velocidade!"
-  },
-  "result": {
-    "title": "Teste concluído!",
-    "wpm": "WPM",
-    "accuracy": "Precisão",
-    "combo": "Melhor combo",
-    "share": "🔗 Compartilhar resultado",
-    "restart": "Tentar novamente",
-    "back": "Voltar ao menu",
-    "copied": "Resultado copiado para a área de transferência!"
-  },
-  "rec": {
-    "title": "Experimente também"
-  },
-  "share": {
-    "text": "Velocidade de digitação: {wpm} WPM / Precisão: {accuracy}% - Tente!",
-    "title": "Teste de velocidade de digitação"
-  },
-  "difficulty.title": "Escolha a dificuldade",
-  "difficulty.easy": "Fácil",
-  "difficulty.easy.desc": "90s / 20 palavras",
-  "difficulty.normal": "Normal",
-  "difficulty.normal.desc": "60s / 30 palavras",
-  "difficulty.hard": "Difícil",
-  "difficulty.hard.desc": "30s / 40 palavras",
-  "related": {
-    "title": "Explore mais",
-    "reactionTest": "Teste de reação",
-    "devQuiz": "Quiz de programação",
-    "wordGuess": "Adivinhe a palavra",
-    "wordScramble": "Embaralha palavras"
-  },
-  "head": {
-    "title": "Teste de Velocidade de Digitação | DopaBrain",
-    "description": "Jogo de medição WPM. Grátis no navegador e sem cadastro."
-  },
-  "help": {
-    "title": "Como sua velocidade de digitação é calculada",
-    "p1": "WPM significa palavras por minuto. Cada cinco caracteres contam como uma palavra, e o resultado cai conforme a precisão; por isso, digitar rápido com muitos erros rende menos do que digitar com constância.",
-    "p2": "O modo palavras é contra o relógio: 90 segundos no fácil, 60 no normal e 30 no difícil. O modo frases pede que você complete os textos exibidos, algo mais próximo da escrita do dia a dia.",
-    "p3": "Para melhorar, diminua o ritmo até quase não errar, olhe para o texto e não para as teclas e pratique alguns minutos por vez. Compare apenas resultados do mesmo modo, dificuldade e teclado."
-  }
+ "meta": {
+  "title": "Teste de velocidade de digitação - Meça suas PPM grátis | DopaBrain",
+  "description": "Copie frases por 30 segundos e veja suas palavras por minuto e sua precisão. Teste de digitação grátis, sem cadastro."
+ },
+ "app": {
+  "title": "Teste de velocidade de digitação"
+ },
+ "pick": {
+  "text": "Escolher o texto",
+  "time": "Escolher o tempo",
+  "own": "Português",
+  "english": "Inglês",
+  "sec": "{n} s"
+ },
+ "play": {
+  "prompt": "Digite aqui para começar",
+  "unit": "PPM",
+  "speed": "Velocidade",
+  "accuracy": "Precisão",
+  "time": "Tempo",
+  "best": "Recorde: {n}"
+ },
+ "end": {
+  "cars": "Seu trem tem {n} vagões",
+  "carOne": "Seu trem tem um vagão",
+  "record": "Novo recorde!",
+  "missed": "Letras que escaparam",
+  "studies": "Em grandes estudos, a média ao digitar em inglês foi de 52 no computador e 36 no celular.",
+  "again": "De novo",
+  "empty": "Ainda não há letras certas. Copie a frase exatamente como aparece."
+ },
+ "tip": {
+  "slow": "Tente ir um pouco mais devagar. Com menos correções, o total sobe.",
+  "fade": "Você desacelerou no fim. Comece com mais calma para manter o ritmo.",
+  "good": "Preciso e constante. Para acelerar, leia uma palavra à frente dos dedos."
+ },
+ "share": {
+  "button": "Compartilhar",
+  "copied": "Copiado!",
+  "error": "O link não foi copiado. Copie o endereço do navegador.",
+  "text": "Minha velocidade de digitação foi {n}. E a sua?"
+ },
+ "related": {
+  "title": "Experimente a seguir",
+  "animal": "Teste de Personalidade Animal",
+  "animalLine": "Encontre seu animal interior",
+  "word": "Adivinhe a palavra em inglês",
+  "snake": "Jogo da cobrinha",
+  "mines": "Campo Minado"
+ },
+ "help": {
+  "title": "Como sua velocidade é medida",
+  "p1": "PPM quer dizer palavras por minuto. Cada cinco caracteres certos, com espaços, contam como uma palavra. Os erros corrigidos também entram na precisão.",
+  "p2": "A média de 52 no computador vem de um estudo de 2018 com cerca de 168 mil pessoas, e a de 36 no celular, de um de 2019 com cerca de 37 mil. São números para textos em inglês. Para acompanhar seu progresso, compare seus resultados no mesmo teclado."
+ },
+ "ui": {
+  "skip": "Pular para o conteúdo",
+  "theme": "Alternar claro e escuro",
+  "lang": "Mudar idioma",
+  "home": "DopaBrain Início"
+ }
 }

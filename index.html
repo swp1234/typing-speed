@@ -4,26 +4,20 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="robots" content="max-image-preview:large">
-    <meta name="description" data-i18n="head.description" content="Measure your typing speed in WPM with accuracy tracking. Free online typing test with word and sentence modes. Improve your keyboard skills on DopaBrain!">
-    <meta name="dateModified" content="2026-08-30">
+    <meta name="description" content="Copy short sentences for 30 seconds and see your WPM and accuracy. A free typing speed test that starts with your first key, no sign-up.">
+    <meta name="dateModified" content="2026-12-25">
     <meta name="theme-color" content="#3498db">
-    <title data-i18n="head.title">Typing Speed Test - Check Your WPM Free | DopaBrain</title>
+    <title>Typing Speed Test - Check Your WPM Free | DopaBrain</title>
     <link rel="canonical" href="https://dopabrain.com/typing-speed/">
     <link rel="manifest" href="manifest.json">
     <link rel="icon" type="image/svg+xml" href="icon-192.svg">
     <link rel="apple-touch-icon" href="icon-192.svg">
     <!-- Restore theme before render to prevent FOUC -->
     <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.setAttribute('data-theme',t);}catch(e){}</script>
-    <link rel="stylesheet" href="css/style.css">
-    <!-- Preload critical resources -->
-    <link rel="preload" href="css/style.css" as="style">
-    <!-- Prefetch app scripts -->
-    <link rel="prefetch" href="js/word-data.js">
-    <link rel="prefetch" href="js/app.js">
-    <script src="js/i18n.js" defer></script>
+    <link rel="stylesheet" href="css/style.css?v=20261225">
     <!-- Open Graph & Social Media Meta Tags -->
     <meta property="og:title" content="Typing Speed Test - Check Your WPM Free | DopaBrain">
-    <meta property="og:description" content="Measure your typing speed in WPM! 60-second word test or sentence mode. How fast can you type? Play free!">
+    <meta property="og:description" content="Copy short sentences for 30 seconds and see your WPM and accuracy. A free typing speed test that starts with your first key, no sign-up.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://dopabrain.com/typing-speed/">
     <meta property="og:image" content="https://dopabrain.com/portal/img/og/typing-speed.png">
@@ -40,8 +34,8 @@
 <link rel="alternate" hreflang="en" href="https://dopabrain.com/typing-speed/">
 <link rel="alternate" hreflang="x-default" href="https://dopabrain.com/typing-speed/">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Typing Speed Test - Check Your WPM Free">
-    <meta name="twitter:description" content="How many words can you type accurately in 60 seconds? Free test!">
+    <meta name="twitter:title" content="Typing Speed Test - Check Your WPM Free | DopaBrain">
+    <meta name="twitter:description" content="Copy short sentences for 30 seconds and see your WPM and accuracy. A free typing speed test that starts with your first key, no sign-up.">
     <meta name="twitter:image" content="https://dopabrain.com/portal/img/og/typing-speed.png">
     <meta name="twitter:site" content="@dopabrain">
     <!-- Schema.org Structured Data -->
@@ -50,7 +44,7 @@
       "@context": "https://schema.org",
       "@type": "SoftwareApplication",
       "name": "Typing Speed Test - Check Your WPM Free",
-      "description": "Measure your typing speed in WPM with accuracy tracking. Word and sentence modes available. Free online typing test!",
+      "description": "Copy short sentences for 30 seconds and see your WPM and accuracy. A free typing speed test that starts with your first key, no sign-up.",
       "url": "https://dopabrain.com/typing-speed/",
       "image": "https://dopabrain.com/typing-speed/icon-512.svg",
       "applicationCategory": "UtilitiesApplication",
@@ -68,7 +62,7 @@
       },
       "inLanguage": ["ko", "en", "zh", "hi", "ru", "ja", "es", "pt", "id", "tr", "de", "fr"],
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD", "availability": "https://schema.org/InStock" },
-      "featureList": "3 Difficulty Levels, 2 Test Modes, Live WPM Display, Accuracy Stats, Local Score History, Social Sharing"
+      "featureList": "Speed and accuracy, 30 or 60 seconds, sentences in 12 languages, missed letters, best results"
     }
     </script>
     <script type="application/ld+json">
@@ -88,207 +82,92 @@
   <link rel="stylesheet" id="dopabrain-theme-d-css" href="/portal/css/theme-d.css?v=20261223c">
   <link rel="stylesheet" id="dopabrain-domains-css" href="/portal/css/domains.css?v=20261224">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Gowun+Batang:wght@700&family=Jua&family=Nanum+Myeongjo:wght@800&family=Gowun+Dodum&display=swap" media="print" onload="this.media='all'">
-<style>.db-help{max-width:640px;margin:32px auto;padding:0 16px;text-align:left;line-height:1.7;font-size:15px;color:inherit}.db-help h2{font-size:18px;line-height:1.4;margin:0 0 8px;color:inherit}.db-help p{margin:0 0 12px;color:inherit}</style>
 </head>
-<body data-typing-speed-contract="2026-08-30">
-    <!-- Skip to main content link for keyboard users -->
-    <a href="#main-content" class="skip-link" data-i18n="app.skipLink">Skip to content</a>
+<body data-typing-speed-contract="2026-12-25">
+  <a class="skip-link" href="#main-content" data-i18n="ui.skip">Skip to content</a>
+  <div id="app-loader" aria-hidden="true"></div>
+  <header class="ty-bar">
+    <a class="ty-brand" href="/portal/">DopaBrain</a>
+    <button id="themeToggle" class="ty-round" type="button" data-i18n-aria-label="ui.theme" aria-label="Switch light or dark">🌙</button>
+    <div class="ty-lang">
+      <button id="langBtn" class="ty-round" type="button" data-i18n-aria-label="ui.lang" aria-label="Change language" aria-expanded="false" aria-controls="langMenu">🌐</button>
+      <div id="langMenu" class="ty-menu" hidden>
+        <button type="button" data-lang="ko">한국어</button>
+        <button type="button" data-lang="en">English</button>
+        <button type="button" data-lang="zh">中文</button>
+        <button type="button" data-lang="hi">हिन्दी</button>
+        <button type="button" data-lang="ru">Русский</button>
+        <button type="button" data-lang="ja">日本語</button>
+        <button type="button" data-lang="es">Español</button>
+        <button type="button" data-lang="pt">Português</button>
+        <button type="button" data-lang="id">Indonesia</button>
+        <button type="button" data-lang="tr">Türkçe</button>
+        <button type="button" data-lang="de">Deutsch</button>
+        <button type="button" data-lang="fr">Français</button>
+      </div>
+    </div>
+  </header>
 
-    <div class="app-loader" id="app-loader">
-        <div class="loader-content">
-            <div class="loader-emoji">⌨️</div>
-            <div class="loader-spinner"></div>
-            <div class="loader-text" data-i18n="app.loading">Loading...</div>
-        </div>
+  <main id="main-content" class="ty-main" tabindex="-1">
+    <h1 data-i18n="app.title">Typing Speed Test</h1>
+    <div class="ty-picks">
+      <div id="texts" class="ty-tabs" role="group" data-i18n-aria-label="pick.text" aria-label="Choose the text" hidden>
+        <button type="button" data-text="own" data-i18n="pick.own">English</button>
+        <button type="button" data-text="en" data-i18n="pick.english">English</button>
+      </div>
+      <div id="times" class="ty-tabs" role="group" data-i18n-aria-label="pick.time" aria-label="Choose the time">
+        <button type="button" data-seconds="30">30 s</button>
+        <button type="button" data-seconds="60">60 s</button>
+      </div>
+    </div>
+    <div id="board" class="ty-board">
+      <div id="train" class="ty-train" aria-hidden="true"><b></b><i></i></div>
+      <div id="typing">
+        <dl class="ty-hud">
+          <div><dt data-i18n="play.time">Time left</dt><dd id="timeLeft">30</dd></div>
+          <div><dt id="speedUnit">WPM</dt><dd id="liveSpeed">–</dd></div>
+          <div><dt data-i18n="play.accuracy">Accuracy</dt><dd id="liveAccuracy">100%</dd></div>
+        </dl>
+        <div id="sentence" class="ty-line"></div>
+        <input id="typeBox" class="ty-box" type="text" autocomplete="off" autocorrect="off" autocapitalize="none" spellcheck="false" enterkeyhint="next" aria-describedby="sentence" data-i18n-aria-label="play.prompt" aria-label="Type here to start" placeholder="Type here to start">
+        <div id="following" class="ty-next-line" aria-hidden="true"></div>
+      </div>
+      <section id="result" hidden>
+        <h2 id="resultTitle" tabindex="-1"></h2>
+        <dl id="numbers" class="ty-numbers">
+          <div><dt data-i18n="play.speed">Speed</dt><dd><b id="resultSpeed"></b> <span id="resultUnit"></span></dd></div>
+          <div><dt data-i18n="play.accuracy">Accuracy</dt><dd><b id="resultAccuracy"></b></dd></div>
+        </dl>
+        <p id="resultNote"></p>
+        <div id="graph" class="ty-graph" aria-hidden="true"></div>
+        <p id="resultTip"></p>
+        <div id="missed" class="ty-missed"><span data-i18n="end.missed">Letters that slipped</span><span id="missedKeys"></span></div>
+        <p id="studies" data-i18n="end.studies">In large studies, people typing English averaged 52 WPM on a computer and 36 WPM on a phone.</p>
+        <button id="again" class="ty-btn" type="button" data-i18n="end.again">Try again</button>
+        <button id="sendBtn" class="ty-btn soft" type="button" data-i18n="share.button">Share</button>
+        <p id="share-status" role="status"></p>
+      </section>
     </div>
 
-    <!-- Sound Toggle -->
-    <button class="sound-toggle" id="sound-toggle" onclick="if(window.sfx)window.sfx.resume();const enabled=window.sfx?window.sfx.toggle():false;this.textContent=enabled?'🔊':'🔇';" title="Toggle Sound">🔊</button>
+    <nav id="after" class="ty-next" aria-labelledby="next-title" hidden>
+      <h2 id="next-title" data-i18n="related.title">Try one of these next</h2>
+      <a href="/animal-personality/" class="related-card ty-first"><img src="/portal/img/domains/persona/animal-personality.svg" alt="" width="240" height="180" loading="lazy"><span><strong data-i18n="related.animal">Animal Personality Test</strong><span data-i18n="related.animalLine">Find your inner animal</span></span></a>
+      <div class="ty-grid">
+        <a href="/word-guess/" class="related-card"><img src="/portal/img/domains/brain/word-guess.svg" alt="" width="240" height="180" loading="lazy"><strong data-i18n="related.word">Word Guess</strong></a>
+        <a href="/snake-game/" class="related-card"><img src="/portal/img/domains/brain/snake-game.svg" alt="" width="240" height="180" loading="lazy"><strong data-i18n="related.snake">Snake Game</strong></a>
+        <a href="/minesweeper/" class="related-card"><img src="/portal/img/domains/brain/minesweeper.svg" alt="" width="240" height="180" loading="lazy"><strong data-i18n="related.mines">Minesweeper</strong></a>
+      </div>
+    </nav>
 
-    <style>.sound-toggle{position:absolute;top:12px;right:112px;width:44px;height:44px;border-radius:50%;border:1px solid rgba(255,255,255,0.15);background:rgba(255,255,255,0.08);color:#fff;font-size:18px;cursor:pointer;z-index:100;display:flex;align-items:center;justify-content:center;transition:background 0.2s;backdrop-filter:blur(8px)}.sound-toggle:hover{background:rgba(255,255,255,0.2)}.sound-toggle:active{transform:scale(0.95)}[data-theme="light"] .sound-toggle{background:rgba(0,0,0,0.06);border-color:rgba(0,0,0,0.12);color:#333}</style>
-
-    <!-- Theme Toggle -->
-    <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">☀️</button>
-
-    <!-- Language Selector -->
-    <div class="language-selector">
-        <button class="lang-btn" id="lang-toggle" title="Select Language">🌐</button>
-        <div class="lang-menu hidden" id="lang-menu">
-            <button class="lang-option" data-lang="ko">🇰🇷 한국어</button>
-            <button class="lang-option" data-lang="en">🇺🇸 English</button>
-            <button class="lang-option" data-lang="ja">🇯🇵 日本語</button>
-            <button class="lang-option" data-lang="zh">🇨🇳 中文</button>
-            <button class="lang-option" data-lang="hi">🇮🇳 हिन्दी</button>
-            <button class="lang-option" data-lang="ru">🇷🇺 Русский</button>
-            <button class="lang-option" data-lang="es">🇪🇸 Español</button>
-            <button class="lang-option" data-lang="pt">🇧🇷 Português</button>
-            <button class="lang-option" data-lang="id">🇮🇩 Indonesia</button>
-            <button class="lang-option" data-lang="tr">🇹🇷 Türkçe</button>
-            <button class="lang-option" data-lang="de">🇩🇪 Deutsch</button>
-            <button class="lang-option" data-lang="fr">🇫🇷 Français</button>
-        </div>
-    </div>
-
-    <div class="app-container">
-        <!-- Header -->
-        <div class="header">
-            <h1 class="app-title">
-                <span class="app-emoji">⌨️</span>
-                <span data-i18n="app.title">Typing Speed Test</span>
-            </h1>
-            <p class="app-subtitle" data-i18n="app.subtitle">Measure your WPM</p>
-        </div>
-
-        <div class="main-content">
-            <!-- Start Screen -->
-            <div id="start-screen" class="start-screen active">
-                <div class="dx-stage" aria-hidden="true"><img class="dx-char" src="/portal/img/domains/brain/typing-speed.svg" alt="" width="240" height="180"></div><div class="info-box" data-i18n="start.info">Test your typing speed in two different modes!</div>
-
-                <div class="mode-grid">
-                    <!-- Word Mode -->
-                    <button type="button" class="mode-card" data-mode="word">
-                        <div class="mode-emoji">🎯</div>
-                        <div class="mode-title" data-i18n="mode.word">Word Mode</div>
-                        <div class="mode-desc" data-i18n="mode.word.desc">Type words for 60 seconds</div>
-                    </button>
-
-                    <!-- Sentence Mode -->
-                    <button type="button" class="mode-card" data-mode="sentence">
-                        <div class="mode-emoji">📝</div>
-                        <div class="mode-title" data-i18n="mode.sentence">Sentence Mode</div>
-                        <div class="mode-desc" data-i18n="mode.sentence.desc">Complete the given sentences</div>
-                    </button>
-                </div>
-
-                <!-- Difficulty Selection (shown after mode select) -->
-                <div id="difficulty-select" class="difficulty-select hidden">
-                    <h3 data-i18n="difficulty.title">Select Difficulty</h3>
-                    <div class="difficulty-grid">
-                        <button class="difficulty-card" data-difficulty="easy">
-                            <div class="diff-emoji">🟢</div>
-                            <div class="diff-title" data-i18n="difficulty.easy">Easy</div>
-                            <div class="diff-desc" data-i18n="difficulty.easy.desc">90s / 20 words</div>
-                        </button>
-                        <button class="difficulty-card" data-difficulty="normal">
-                            <div class="diff-emoji">🟡</div>
-                            <div class="diff-title" data-i18n="difficulty.normal">Normal</div>
-                            <div class="diff-desc" data-i18n="difficulty.normal.desc">60s / 30 words</div>
-                        </button>
-                        <button class="difficulty-card" data-difficulty="hard">
-                            <div class="diff-emoji">🔴</div>
-                            <div class="diff-title" data-i18n="difficulty.hard">Hard</div>
-                            <div class="diff-desc" data-i18n="difficulty.hard.desc">30s / 40 words</div>
-                        </button>
-                    </div>
-                </div>
-
-                <div class="stats-summary">
-                    <div class="stat-row">
-                        <span class="stat-label" data-i18n="stats.lastWpm">Last WPM</span>
-                        <span class="stat-value" id="last-wpm">-</span>
-                    </div>
-                    <div class="stat-row">
-                        <span class="stat-label" data-i18n="stats.lastAccuracy">Last Accuracy</span>
-                        <span class="stat-value" id="last-accuracy">-</span>
-                    </div>
-                    <div class="stat-row">
-                        <span class="stat-label" data-i18n="stats.bestWpm">Best WPM</span>
-                        <span class="stat-value" id="best-wpm">-</span>
-                    </div>
-                </div>
-            <section class="db-help" aria-labelledby="help-title"><h2 id="help-title" data-i18n="help.title">How your typing speed is worked out</h2><p data-i18n="help.p1">WPM means words per minute. One word is counted as five characters, and the result is lowered by your accuracy, so fast typing with many mistakes scores less than steady typing.</p><p data-i18n="help.p2">Word Mode gives you single words against the clock: 90 seconds on Easy, 60 on Normal and 30 on Hard. Sentence Mode asks you to finish the sentences shown, which is closer to everyday writing.</p><p data-i18n="help.p3">To improve, slow down until you make almost no mistakes, keep your eyes on the text instead of the keys, and practise for a few minutes at a time. Compare results only from the same mode, difficulty and keyboard.</p></section>
-</div>
-
-            <!-- Game Screen -->
-            <div id="game-screen" class="game-screen">
-                <div class="game-hud">
-                    <div class="hud-stat">
-                        <span class="hud-label" data-i18n="result.wpm">WPM</span>
-                        <span class="hud-value" id="live-wpm">0</span>
-                    </div>
-                    <div class="timer-display" id="timer-display">60s</div>
-                    <div class="hud-stat">
-                        <span class="hud-label" data-i18n="result.accuracy">Accuracy</span>
-                        <span class="hud-value" id="live-accuracy">100%</span>
-                    </div>
-                </div>
-
-                <div class="combo-display hidden" id="combo-display">0x</div>
-
-                <div class="progress-bar">
-                    <div class="progress-fill" id="progress-fill"></div>
-                </div>
-
-                <div class="typing-area active">
-                    <div class="typing-display" id="typing-display">
-                        <!-- 타이핑 표시 -->
-                    </div>
-                    <input
-                        type="text"
-                        class="typing-input"
-                        id="typing-input"
-                        placeholder="Start typing here..."
-                        data-i18n="game.placeholder"
-                        autocomplete="off"
-                        spellcheck="false"
-                    >
-                </div>
-
-                <div class="info-box" data-i18n="game.info">Accuracy is more important than speed!</div>
-            </div>
-
-            <!-- Result Screen -->
-            <div id="result-screen" class="result-screen">
-                <div class="result-emoji" id="result-emoji">⭐</div>
-                <div class="result-title" id="result-title" data-i18n="result.title">Test Complete!</div>
-                <div class="result-stats">
-                    <div class="result-stat">
-                        <div class="result-stat-value" id="result-wpm">0</div>
-                        <div class="result-stat-label" data-i18n="result.wpm">WPM</div>
-                    </div>
-                    <div class="result-stat">
-                        <div class="result-stat-value" id="result-accuracy">0%</div>
-                        <div class="result-stat-label" data-i18n="result.accuracy">Accuracy</div>
-                    </div>
-                    <div class="result-stat hidden">
-                        <div class="result-stat-value" id="result-combo">0x</div>
-                        <div class="result-stat-label" data-i18n="result.combo">Best Combo</div>
-                    </div>
-                </div>
-
-                <button class="share-button" id="share-button" data-i18n="result.share">🔗 Share Result</button>
-
-                <div class="button-group">
-                    <button class="btn" id="restart-button" data-i18n="result.restart">Try Again</button>
-                    <button class="btn btn-secondary" id="back-button" data-i18n="result.back">Back to Menu</button>
-                </div>
-            </div>
-        </div>
-
-        <!-- Footer with Home Link -->
-        <footer class="game-footer">
-            <a href="https://dopabrain.com/portal/" class="back-link">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="16" height="16" aria-hidden="true"><path d="m15 18-6-6 6-6"></path></svg>
-                DopaBrain
-            </a>
-        </footer>
-    </div>
-
-    <script src="js/sound-engine.js"></script>
-    <script src="js/word-data.js" defer></script>
-    <script src="/portal/js/haptic.js"></script>
-    <script src="/portal/js/daily-streak.js"></script>
-    <script src="/portal/js/achievements.js" defer></script>
-    <script src="js/app.js" defer></script>
-    <div style="max-width:420px;margin:20px auto;padding-top:20px;border-top:1px solid rgba(255,255,255,0.1);">
-  <h3 data-i18n="related.title" style="font-size:16px;color:#a0a0b8;margin-bottom:12px;text-align:center;">More to Explore</h3>
-  <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;">
-    <a href="/reaction-test/" style="display:flex;flex-direction:column;align-items:center;gap:6px;padding:14px 8px;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);border-radius:12px;text-decoration:none;color:#fff;"><span style="font-size:28px;">⚡</span><span data-i18n="related.reactionTest" style="font-size:12px;font-weight:600;color:#a0a0b8;">Reaction Test</span></a>
-    <a href="/dev-quiz/" style="display:flex;flex-direction:column;align-items:center;gap:6px;padding:14px 8px;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);border-radius:12px;text-decoration:none;color:#fff;"><span style="font-size:28px;">💻</span><span data-i18n="related.devQuiz" style="font-size:12px;font-weight:600;color:#a0a0b8;">Dev Quiz</span></a>
-    <a href="/word-guess/" style="display:flex;flex-direction:column;align-items:center;gap:6px;padding:14px 8px;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.1);border-radius:12px;text-decoration:none;color:#fff;"><span style="font-size:28px;">📝</span><span data-i18n="related.wordGuess" style="font-size:12px;font-weight:600;color:#a0a0b8;">Word Guess</span></a>
-  </div>
-</div>
-    <script src="/portal/js/cross-promo.js" defer></script>
-<script src="/portal/js/app-head.js" defer></script>
+    <section class="ty-about" aria-labelledby="help-title">
+      <h2 id="help-title" data-i18n="help.title">How your typing speed is measured</h2>
+      <p data-i18n="help.p1">WPM means words per minute, and every five correct characters, spaces included, count as one word. Letters you fix still count as misses in your accuracy, so clean typing pays off.</p>
+      <p data-i18n="help.p2">The computer average of 52 WPM comes from a 2018 study of about 168,000 people, and the phone average of 36 WPM from a 2019 study of about 37,000. For progress, compare your own results on the same keyboard.</p>
+    </section>
+  </main>
+  <footer class="ty-foot"><a href="/portal/" data-i18n="ui.home">DopaBrain Home</a></footer>
+  <script src="js/i18n.js?v=20261225"></script>
+  <script src="js/texts.js?v=20261225"></script>
+  <script src="js/app.js?v=20261225"></script>
 </body>
 </html>

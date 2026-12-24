@@ -1,67 +1,63 @@
 {
-  "app": {
-    "title": "Yazma Hızı Testi",
-    "subtitle": "WPM'nizi ölçün",
-    "loading": "Yükleniyor...",
-    "skipLink": "İçeriğe geç"
-  },
-  "start": {
-    "info": "Yazma hızınızı iki farklı modda test edin!"
-  },
-  "mode": {
-    "word": "Kelime modu",
-    "word.desc": "60 saniye boyunca kelime yazın",
-    "sentence": "Cümle modu",
-    "sentence.desc": "Verilen cümleleri tamamlayın"
-  },
-  "stats": {
-    "lastWpm": "Son WPM",
-    "lastAccuracy": "Son doğruluk",
-    "bestWpm": "En yüksek WPM"
-  },
-  "game": {
-    "placeholder": "Buradan yazmaya başlayın...",
-    "info": "Hız yazarken doğruluk daha önemlidir!"
-  },
-  "result": {
-    "title": "Test tamamlandı!",
-    "wpm": "WPM",
-    "accuracy": "Doğruluk",
-    "combo": "En iyi kombo",
-    "share": "🔗 Sonucu paylaş",
-    "restart": "Tekrar dene",
-    "back": "Menüye dön",
-    "copied": "Sonuç panoya kopyalandı!"
-  },
-  "rec": {
-    "title": "Bunları da deneyin"
-  },
-  "share": {
-    "text": "Yazma Hızı: {wpm} WPM / Doğruluk: {accuracy}% - Dene!",
-    "title": "Yazma Hızı Testi"
-  },
-  "difficulty.title": "Zorluk Seçin",
-  "difficulty.easy": "Kolay",
-  "difficulty.easy.desc": "90sn / 20 kelime",
-  "difficulty.normal": "Normal",
-  "difficulty.normal.desc": "60sn / 30 kelime",
-  "difficulty.hard": "Zor",
-  "difficulty.hard.desc": "30sn / 40 kelime",
-  "related": {
-    "title": "Daha fazla keşfet",
-    "reactionTest": "Reaksiyon testi",
-    "devQuiz": "Geliştirici quiz",
-    "wordGuess": "Kelime tahmin",
-    "wordScramble": "Kelime karıştırma"
-  },
-  "head": {
-    "title": "Yazma Hızı Testi | DopaBrain",
-    "description": "WPM ölçüm oyunu. Tarayıcıda ücretsiz, kayıt gerekmez."
-  },
-  "help": {
-    "title": "Yazma hızınız nasıl hesaplanır",
-    "p1": "WPM, dakikadaki kelime sayısıdır. Her beş karakter bir kelime sayılır ve sonuç doğruluğa göre düşürülür; bu yüzden çok hatalı hızlı yazmak, düzenli yazmaktan daha az puan getirir.",
-    "p2": "Kelime modu süreye karşıdır: kolayda 90, normalde 60, zorda 30 saniye. Cümle modunda gösterilen cümleleri tamamlarsınız; bu, günlük yazmaya daha yakındır.",
-    "p3": "Gelişmek için neredeyse hiç hata yapmayacak kadar yavaşlayın, tuşlara değil metne bakın ve her seferinde birkaç dakika çalışın. Yalnızca aynı mod, zorluk ve klavyedeki sonuçları karşılaştırın."
-  }
+ "meta": {
+  "title": "Yazma Hızı Testi - Dakikada Kaç Kelime? Ücretsiz | DopaBrain",
+  "description": "30 saniye boyunca cümleleri yazın, dakikadaki kelime sayınızı ve doğruluğunuzu görün. Ücretsiz klavye hız testi, üyelik yok."
+ },
+ "app": {
+  "title": "Yazma hızı testi"
+ },
+ "pick": {
+  "text": "Metin seçin",
+  "time": "Süre seçin",
+  "own": "Türkçe",
+  "english": "İngilizce",
+  "sec": "{n} sn"
+ },
+ "play": {
+  "prompt": "Başlamak için buraya yazın",
+  "unit": "kelime/dk",
+  "speed": "Hız",
+  "accuracy": "Doğruluk",
+  "time": "Kalan süre",
+  "best": "En iyi: {n}"
+ },
+ "end": {
+  "cars": "Treninizde {n} vagon var",
+  "carOne": "Treninizde bir vagon var",
+  "record": "Yeni rekor!",
+  "missed": "Kaçırdığınız harfler",
+  "studies": "Büyük araştırmalarda İngilizce yazanların ortalaması bilgisayarda 52, telefonda 36 oldu.",
+  "again": "Tekrar dene",
+  "empty": "Henüz doğru harf yok. Cümleyi gördüğünüz gibi yazın."
+ },
+ "tip": {
+  "slow": "Biraz daha yavaş yazmayı deneyin. Daha az düzeltme, toplamda daha çok hız demektir.",
+  "fade": "Sona doğru yavaşladınız. Biraz daha sakin başlarsanız temponuz eşit kalır.",
+  "good": "Doğru ve dengeli. Hızlanmak için parmaklarınızdan bir kelime ilerisini okuyun."
+ },
+ "share": {
+  "button": "Paylaş",
+  "copied": "Kopyalandı!",
+  "error": "Bağlantı kopyalanamadı. Adresi tarayıcıdan kopyalayın.",
+  "text": "Yazma hızım {n}. Sizinki kaç?"
+ },
+ "related": {
+  "title": "Sırada bunlar var",
+  "animal": "Hayvan Kişilik Testi",
+  "animalLine": "İç hayvanınızı bulun",
+  "word": "İngilizce Kelime Bulmaca",
+  "snake": "Yılan Oyunu",
+  "mines": "Mayın Tarlası"
+ },
+ "help": {
+  "title": "Yazma hızınız nasıl ölçülüyor",
+  "p1": "Boşluklar dahil her beş doğru karakter bir kelime sayılır ve dakikaya bölünür. Düzelttiğiniz hatalar da doğruluk oranını düşürür.",
+  "p2": "Bilgisayardaki 52 ortalaması 2018'de yaklaşık 168.000 kişiyle, telefondaki 36 ortalaması 2019'da yaklaşık 37.000 kişiyle yapılan araştırmalardan gelir. Bu sayılar İngilizce metin içindir. Gelişiminizi görmek için aynı klavyedeki sonuçlarınızı karşılaştırın."
+ },
+ "ui": {
+  "skip": "İçeriğe geç",
+  "theme": "Açık veya koyu yap",
+  "lang": "Dili değiştir",
+  "home": "DopaBrain Ana Sayfa"
+ }
 }

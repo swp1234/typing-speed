@@ -1,67 +1,63 @@
 {
-  "app": {
-    "title": "Prueba de velocidad de escritura",
-    "subtitle": "Mide tu WPM",
-    "loading": "Cargando...",
-    "skipLink": "Ir al contenido"
-  },
-  "start": {
-    "info": "¡Prueba tu velocidad de escritura en dos modos diferentes!"
-  },
-  "mode": {
-    "word": "Modo de palabras",
-    "word.desc": "Escribe palabras durante 60 segundos",
-    "sentence": "Modo de oraciones",
-    "sentence.desc": "Completa las oraciones dadas"
-  },
-  "stats": {
-    "lastWpm": "Último WPM",
-    "lastAccuracy": "Última precisión",
-    "bestWpm": "Mejor WPM"
-  },
-  "game": {
-    "placeholder": "Comienza a escribir aquí...",
-    "info": "¡La precisión es más importante que la velocidad!"
-  },
-  "result": {
-    "title": "¡Prueba completada!",
-    "wpm": "WPM",
-    "accuracy": "Precisión",
-    "combo": "Mejor combo",
-    "share": "🔗 Compartir resultado",
-    "restart": "Intentar de nuevo",
-    "back": "Volver al menú",
-    "copied": "¡Resultado copiado al portapapeles!"
-  },
-  "rec": {
-    "title": "Prueba también"
-  },
-  "share": {
-    "text": "Velocidad de escritura: {wpm} WPM / Precisión: {accuracy}% - ¡Inténtalo!",
-    "title": "Prueba de velocidad de escritura"
-  },
-  "difficulty.title": "Elige dificultad",
-  "difficulty.easy": "Fácil",
-  "difficulty.easy.desc": "90s / 20 palabras",
-  "difficulty.normal": "Normal",
-  "difficulty.normal.desc": "60s / 30 palabras",
-  "difficulty.hard": "Difícil",
-  "difficulty.hard.desc": "30s / 40 palabras",
-  "related": {
-    "title": "Explora más",
-    "reactionTest": "Test de reacción",
-    "devQuiz": "Quiz de programación",
-    "wordGuess": "Adivina la palabra",
-    "wordScramble": "Sopa de letras"
-  },
-  "head": {
-    "title": "Prueba de Velocidad de Escritura | DopaBrain",
-    "description": "Juego de medición WPM. Gratis en tu navegador y sin registro."
-  },
-  "help": {
-    "title": "Cómo se calcula tu velocidad al escribir",
-    "p1": "WPM significa palabras por minuto. Cada cinco caracteres cuentan como una palabra y el resultado baja según tu precisión, así que escribir rápido con muchos errores puntúa menos que escribir con constancia.",
-    "p2": "El modo palabras va contrarreloj: 90 segundos en fácil, 60 en normal y 30 en difícil. El modo frases te pide completar los textos mostrados, algo más parecido a escribir a diario.",
-    "p3": "Para mejorar, baja el ritmo hasta casi no fallar, mira el texto y no las teclas, y practica unos minutos cada vez. Compara solo resultados con el mismo modo, dificultad y teclado."
-  }
+ "meta": {
+  "title": "Test de velocidad de escritura - Mide tus PPM gratis | DopaBrain",
+  "description": "Copia frases durante 30 segundos y mira tus palabras por minuto y tu precisión. Test de mecanografía gratis, sin registro."
+ },
+ "app": {
+  "title": "Test de velocidad de escritura"
+ },
+ "pick": {
+  "text": "Elegir texto",
+  "time": "Elegir tiempo",
+  "own": "Español",
+  "english": "Inglés",
+  "sec": "{n} s"
+ },
+ "play": {
+  "prompt": "Escribe aquí para empezar",
+  "unit": "PPM",
+  "speed": "Velocidad",
+  "accuracy": "Precisión",
+  "time": "Tiempo",
+  "best": "Récord: {n}"
+ },
+ "end": {
+  "cars": "Tu tren tiene {n} vagones",
+  "carOne": "Tu tren tiene un vagón",
+  "record": "¡Nuevo récord!",
+  "missed": "Letras que fallaron",
+  "studies": "En estudios grandes, la media al escribir en inglés fue de 52 en ordenador y 36 en el móvil.",
+  "again": "Otra vez",
+  "empty": "Aún no hay letras correctas. Copia la frase tal como la ves."
+ },
+ "tip": {
+  "slow": "Prueba a ir un poco más despacio. Con menos correcciones, el total sube.",
+  "fade": "Al final bajaste el ritmo. Empieza algo más tranquilo para mantenerlo igual.",
+  "good": "Preciso y constante. Para ir más rápido, lee una palabra por delante de tus dedos."
+ },
+ "share": {
+  "button": "Compartir",
+  "copied": "¡Copiado!",
+  "error": "No se copió el enlace. Copia la dirección del navegador.",
+  "text": "Mi velocidad de escritura es {n}. ¿Y la tuya?"
+ },
+ "related": {
+  "title": "Prueba esto después",
+  "animal": "Test de Personalidad Animal",
+  "animalLine": "Encuentra tu animal interior",
+  "word": "Adivina la palabra en inglés",
+  "snake": "Juego de la serpiente",
+  "mines": "Buscaminas"
+ },
+ "help": {
+  "title": "Cómo se mide tu velocidad",
+  "p1": "PPM significa palabras por minuto. Cada cinco caracteres correctos, con espacios, cuentan como una palabra. Los errores que corriges también bajan la precisión.",
+  "p2": "La media de 52 en ordenador viene de un estudio de 2018 con unas 168 000 personas, y la de 36 en el móvil, de uno de 2019 con unas 37 000. Son datos para textos en inglés. Para ver tu avance, compara tus resultados con el mismo teclado."
+ },
+ "ui": {
+  "skip": "Saltar al contenido",
+  "theme": "Cambiar entre claro y oscuro",
+  "lang": "Cambiar idioma",
+  "home": "DopaBrain Inicio"
+ }
 }

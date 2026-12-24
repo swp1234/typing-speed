@@ -1,67 +1,63 @@
 {
-  "app": {
-    "title": "Test de vitesse de dactylographie",
-    "subtitle": "Mesurez votre WPM",
-    "loading": "Chargement...",
-    "skipLink": "Aller au contenu"
-  },
-  "start": {
-    "info": "Testez votre vitesse de dactylographie dans deux modes différents!"
-  },
-  "mode": {
-    "word": "Mode mots",
-    "word.desc": "Tapez des mots pendant 60 secondes",
-    "sentence": "Mode phrases",
-    "sentence.desc": "Complétez les phrases données"
-  },
-  "stats": {
-    "lastWpm": "Dernier WPM",
-    "lastAccuracy": "Dernière précision",
-    "bestWpm": "Meilleur WPM"
-  },
-  "game": {
-    "placeholder": "Commencez à taper ici...",
-    "info": "La précision est plus importante que la vitesse!"
-  },
-  "result": {
-    "title": "Test terminé!",
-    "wpm": "WPM",
-    "accuracy": "Précision",
-    "combo": "Meilleur combo",
-    "share": "🔗 Partager le résultat",
-    "restart": "Réessayer",
-    "back": "Retour au menu",
-    "copied": "Résultat copié dans le presse-papiers!"
-  },
-  "rec": {
-    "title": "Essayez aussi"
-  },
-  "share": {
-    "text": "Vitesse de dactylographie: {wpm} WPM / Précision: {accuracy}% - Essayez!",
-    "title": "Test de vitesse de dactylographie"
-  },
-  "difficulty.title": "Choisir la difficulté",
-  "difficulty.easy": "Facile",
-  "difficulty.easy.desc": "90s / 20 mots",
-  "difficulty.normal": "Normal",
-  "difficulty.normal.desc": "60s / 30 mots",
-  "difficulty.hard": "Difficile",
-  "difficulty.hard.desc": "30s / 40 mots",
-  "related": {
-    "title": "À découvrir",
-    "reactionTest": "Test de réaction",
-    "devQuiz": "Quiz développeur",
-    "wordGuess": "Devinez le mot",
-    "wordScramble": "Mots mélangés"
-  },
-  "head": {
-    "title": "Test de Vitesse de Saisie | DopaBrain",
-    "description": "Jeu de mesure WPM. Gratuit dans le navigateur, sans inscription."
-  },
-  "help": {
-    "title": "Comment votre vitesse de frappe est calculée",
-    "p1": "WPM signifie mots par minute. Cinq caractères comptent pour un mot, puis le résultat baisse selon la précision : taper vite avec beaucoup de fautes rapporte moins que taper régulièrement.",
-    "p2": "Le mode mots se joue contre la montre : 90 secondes en facile, 60 en normal et 30 en difficile. Le mode phrases demande de terminer les phrases affichées, plus proche de l’écriture de tous les jours.",
-    "p3": "Pour progresser, ralentissez jusqu’à ne presque plus faire de fautes, regardez le texte plutôt que les touches et entraînez-vous quelques minutes à la fois. Comparez seulement des résultats obtenus avec le même mode, le même niveau et le même clavier."
-  }
+ "meta": {
+  "title": "Test de vitesse de frappe - Mesurez vos mots par minute | DopaBrain",
+  "description": "Recopiez des phrases pendant 30 secondes et découvrez votre vitesse et votre précision. Test de dactylographie gratuit, sans inscription."
+ },
+ "app": {
+  "title": "Test de vitesse de frappe"
+ },
+ "pick": {
+  "text": "Choisir le texte",
+  "time": "Choisir la durée",
+  "own": "Français",
+  "english": "Anglais",
+  "sec": "{n} s"
+ },
+ "play": {
+  "prompt": "Tapez ici pour commencer",
+  "unit": "mots/min",
+  "speed": "Vitesse",
+  "accuracy": "Précision",
+  "time": "Temps",
+  "best": "Record : {n}"
+ },
+ "end": {
+  "cars": "Votre train compte {n} wagons",
+  "carOne": "Votre train compte un wagon",
+  "record": "Nouveau record !",
+  "missed": "Lettres manquées",
+  "studies": "Dans de grandes études, la moyenne en anglais était de 52 sur ordinateur et de 36 sur téléphone.",
+  "again": "Rejouer",
+  "empty": "Aucune lettre juste pour l'instant. Recopiez la phrase telle quelle."
+ },
+ "tip": {
+  "slow": "Essayez d'aller un peu moins vite. Moins de corrections, c'est plus de vitesse au total.",
+  "fade": "Vous avez ralenti vers la fin. Commencez plus calmement pour garder un rythme égal.",
+  "good": "Précis et régulier. Pour accélérer, lisez un mot d'avance sur vos doigts."
+ },
+ "share": {
+  "button": "Partager",
+  "copied": "Copié !",
+  "error": "Le lien n’a pas été copié. Copiez l’adresse du navigateur.",
+  "text": "Ma vitesse de frappe : {n}. Et la vôtre ?"
+ },
+ "related": {
+  "title": "À essayer ensuite",
+  "animal": "Test de Personnalité Animale",
+  "animalLine": "Trouvez votre animal intérieur",
+  "word": "Devinez le mot anglais",
+  "snake": "Jeu du serpent",
+  "mines": "Démineur"
+ },
+ "help": {
+  "title": "Comment votre vitesse est mesurée",
+  "p1": "Cinq caractères justes, espaces compris, comptent pour un mot, et le résultat est ramené à une minute. Les fautes corrigées font aussi baisser la précision.",
+  "p2": "La moyenne de 52 sur ordinateur vient d'une étude de 2018 menée auprès d'environ 168 000 personnes, celle de 36 sur téléphone d'une étude de 2019 auprès d'environ 37 000. Elles concernent des textes en anglais. Pour suivre vos progrès, comparez vos résultats sur le même clavier."
+ },
+ "ui": {
+  "skip": "Aller au contenu",
+  "theme": "Clair ou sombre",
+  "lang": "Changer de langue",
+  "home": "DopaBrain Accueil"
+ }
 }

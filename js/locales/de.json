@@ -1,67 +1,63 @@
 {
-  "app": {
-    "title": "Tippgeschwindigkeitstest",
-    "subtitle": "Messen Sie Ihre WPM",
-    "loading": "Lädt...",
-    "skipLink": "Zum Inhalt"
-  },
-  "start": {
-    "info": "Testen Sie Ihre Tippgeschwindigkeit in zwei verschiedenen Modi!"
-  },
-  "mode": {
-    "word": "Wortmodus",
-    "word.desc": "Tippen Sie 60 Sekunden lang Wörter",
-    "sentence": "Satzmodus",
-    "sentence.desc": "Vervollständigen Sie die angegebenen Sätze"
-  },
-  "stats": {
-    "lastWpm": "Letztes WPM",
-    "lastAccuracy": "Letzte Genauigkeit",
-    "bestWpm": "Bestes WPM"
-  },
-  "game": {
-    "placeholder": "Beginnen Sie hier zu tippen...",
-    "info": "Genauigkeit ist wichtiger als Geschwindigkeit!"
-  },
-  "result": {
-    "title": "Test abgeschlossen!",
-    "wpm": "WPM",
-    "accuracy": "Genauigkeit",
-    "combo": "Bester Kombo",
-    "share": "🔗 Ergebnis teilen",
-    "restart": "Erneut versuchen",
-    "back": "Zurück zum Menü",
-    "copied": "Ergebnis in die Zwischenablage kopiert!"
-  },
-  "rec": {
-    "title": "Probier auch das"
-  },
-  "share": {
-    "text": "Tippgeschwindigkeit: {wpm} WPM / Genauigkeit: {accuracy}% - Probieren Sie es!",
-    "title": "Tippgeschwindigkeitstest"
-  },
-  "difficulty.title": "Schwierigkeit wählen",
-  "difficulty.easy": "Leicht",
-  "difficulty.easy.desc": "90s / 20 Wörter",
-  "difficulty.normal": "Normal",
-  "difficulty.normal.desc": "60s / 30 Wörter",
-  "difficulty.hard": "Schwer",
-  "difficulty.hard.desc": "30s / 40 Wörter",
-  "related": {
-    "title": "Mehr entdecken",
-    "reactionTest": "Reaktionstest",
-    "devQuiz": "Entwickler-Quiz",
-    "wordGuess": "Wörter raten",
-    "wordScramble": "Wörter-Scramble"
-  },
-  "head": {
-    "title": "Schreibgeschwindigkeitstest | DopaBrain",
-    "description": "WPM-Messspiel. Kostenlos im Browser, ohne Anmeldung."
-  },
-  "help": {
-    "title": "So wird dein Tipptempo berechnet",
-    "p1": "WPM steht für Wörter pro Minute. Fünf Zeichen zählen als ein Wort, und das Ergebnis sinkt mit der Genauigkeit. Schnelles Tippen mit vielen Fehlern bringt also weniger als gleichmäßiges Tippen.",
-    "p2": "Im Wortmodus läuft die Uhr: 90 Sekunden bei Leicht, 60 bei Normal und 30 bei Schwer. Im Satzmodus tippst du die gezeigten Sätze zu Ende, was dem Alltag näher kommt.",
-    "p3": "Zum Üben erst so langsam tippen, dass kaum Fehler passieren, auf den Text statt auf die Tasten schauen und jeweils ein paar Minuten trainieren. Vergleiche nur Ergebnisse mit gleichem Modus, gleicher Stufe und gleicher Tastatur."
-  }
+ "meta": {
+  "title": "Tipptest - Schreibgeschwindigkeit kostenlos messen (WPM) | DopaBrain",
+  "description": "Tippe 30 Sekunden lang Sätze ab und sieh deine Wörter pro Minute und deine Genauigkeit. Kostenloser Schreibtest ohne Anmeldung."
+ },
+ "app": {
+  "title": "Tipptest"
+ },
+ "pick": {
+  "text": "Text wählen",
+  "time": "Zeit wählen",
+  "own": "Deutsch",
+  "english": "Englisch",
+  "sec": "{n} s"
+ },
+ "play": {
+  "prompt": "Tippe hier, um zu starten",
+  "unit": "WPM",
+  "speed": "Tempo",
+  "accuracy": "Genauigkeit",
+  "time": "Restzeit",
+  "best": "Rekord: {n}"
+ },
+ "end": {
+  "cars": "Dein Zug hat {n} Wagen",
+  "carOne": "Dein Zug hat einen Wagen",
+  "record": "Neuer Rekord!",
+  "missed": "Verfehlte Buchstaben",
+  "studies": "In großen Studien lag der Schnitt bei englischem Text bei 52 am Computer und 36 am Handy.",
+  "again": "Nochmal",
+  "empty": "Noch kein richtiger Buchstabe. Tippe den Satz genau so ab, wie er dasteht."
+ },
+ "tip": {
+  "slow": "Tippe etwas langsamer. Wer weniger verbessert, ist insgesamt schneller.",
+  "fade": "Gegen Ende wurdest du langsamer. Starte etwas ruhiger, dann bleibt das Tempo gleich.",
+  "good": "Genau und gleichmäßig. Für mehr Tempo lies deinen Fingern ein Wort voraus."
+ },
+ "share": {
+  "button": "Teilen",
+  "copied": "Kopiert!",
+  "error": "Der Link wurde nicht kopiert. Kopiere die Adresse aus dem Browser.",
+  "text": "Mein Tipptempo: {n}. Und deins?"
+ },
+ "related": {
+  "title": "Probier als Nächstes",
+  "animal": "Tier-Persönlichkeitstest",
+  "animalLine": "Finde dein inneres Tier",
+  "word": "Englisches Wort erraten",
+  "snake": "Snake",
+  "mines": "Minesweeper"
+ },
+ "help": {
+  "title": "So wird dein Tempo gemessen",
+  "p1": "WPM heißt Wörter pro Minute. Je fünf richtige Zeichen, auch Leerzeichen, zählen als ein Wort. Verbesserte Fehler senken die Genauigkeit trotzdem.",
+  "p2": "Der Schnitt von 52 am Computer stammt aus einer Studie von 2018 mit rund 168.000 Menschen, der von 36 am Handy aus einer von 2019 mit rund 37.000. Beide gelten für englischen Text. Deinen Fortschritt siehst du, wenn du deine Ergebnisse auf derselben Tastatur vergleichst."
+ },
+ "ui": {
+  "skip": "Zum Inhalt springen",
+  "theme": "Hell oder dunkel",
+  "lang": "Sprache ändern",
+  "home": "DopaBrain Startseite"
+ }
 }
