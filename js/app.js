@@ -221,7 +221,7 @@
   async function shareSpeed() {
     const url = `https://dopabrain.com/typing-speed/?lang=${i18n.currentLang}`, text = t("share.text", { n: `${run.speed} ${unit()}` });
     const native = async () => { if (!navigator.share) return false; await navigator.share({ title: t("app.title"), text, url }); return true; };
-    const copy = async () => { try { await navigator.clipboard.writeText(`${text}\n${url}`); $("share-status").textContent = t("share.copied"); return true; } catch (_) { return false; } };
+    const copy = async () => { if (!await SaveShare.copy(`${text}\n${url}`)) throw new DOMException("", "AbortError"); $("share-status").textContent = t("share.copied"); return true; };
     try {
       const done = matchMedia("(pointer: coarse)").matches ? await native() || await copy() : await copy() || await native();
       if (done) trackTyping("typing_test_share"); else $("share-status").textContent = t("share.error");
